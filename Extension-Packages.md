@@ -49,6 +49,6 @@ Extensions for cluster analysis.
 
 Extensions for functional data analysis.
 
-## [mlr3fda](https://github.com/mlr-org/mlr3forecast)
+## [mlr3forecast](https://github.com/mlr-org/mlr3forecast)
 
 Extensions for forecasting.

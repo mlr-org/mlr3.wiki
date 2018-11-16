@@ -1,8 +1,9 @@
 This page collects packages or projects which extend `mlr3`.
 [Open an issue](https://github.com/mlr-org/mlr3/issues/new) to have your project listed here.
 
+# Started
 
-## [mlr3db](https://github.com/mlr-org/mlr3db) 
+## [mlr3db](https://github.com/mlr-org/mlr3db)
 [![lifecycle](https://img.shields.io/badge/lifecycle-maturing-blue.svg)](https://www.tidyverse.org/lifecycle/#maturing)
 
 `DataBackend` for [dplyr](https://cran.r-project.org/package=dplyr).
@@ -20,12 +21,30 @@ Additional learners for regression and classification.
 Pipelines and [DAGs](https://en.wikipedia.org/wiki/Directed_acyclic_graph) for preprocessing and building complex workflows.
 
 
-## [mlr3tuning](https://github.com/mlr-org/mlr3learners)
-[![lifecycle](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://www.tidyverse.org/lifecycle/#experimental)
-
-Additional learners for regression and classification.
-
 ## [mlr3featsel](https://github.com/mlr-org/mlr3featsel)
 [![lifecycle](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://www.tidyverse.org/lifecycle/#experimental)
 
-Feature selection algorithms.
+Featrure filters and feature selection algorithms.
+
+
+# Help wanted
+
+## [mlr3viz](https://github.com/mlr-org/mlr3viz)
+
+Extensions for vizualizaton of mlr3 objects.
+
+## [mlr3survival](https://github.com/mlr-org/mlr3survival)
+
+Extensions for survival analysis.
+
+## [mlr3spatial](https://github.com/mlr-org/mlr3spatial)
+
+Extensions for spatial statistics.
+
+## [mlr3cluster](https://github.com/mlr-org/mlr3cluster)
+
+Extensions for cluster analysis.
+
+## [mlr3fda](https://github.com/mlr-org/mlr3fda)
+
+Extensions for functional data analysis.

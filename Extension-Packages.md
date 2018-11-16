@@ -1,10 +1,13 @@
 This page collects packages or projects which extend `mlr3`.
-[Open an issue](https://github.com/mlr-org/mlr3/issues/new) to have your project listed here.
+[Open an issue](https://github.com/mlr-org/mlr3/issues/new) if you are missing functionality or want your project listed here.
+
 
 # Started
 
 ## [mlr3db](https://github.com/mlr-org/mlr3db)
 [![lifecycle](https://img.shields.io/badge/lifecycle-maturing-blue.svg)](https://www.tidyverse.org/lifecycle/#maturing)
+[![Travis build status](https://travis-ci.org/mlr-org/mlr3db.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3db)
+
 
 `DataBackend` for [dplyr](https://cran.r-project.org/package=dplyr).
 Allows to transparently use various data storage systems, including SQL data bases, or Apache Spark or Google’s BigQuery.
@@ -12,6 +15,7 @@ Allows to transparently use various data storage systems, including SQL data bas
 
 ## [mlr3learners](https://github.com/mlr-org/mlr3learners)
 [![lifecycle](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://www.tidyverse.org/lifecycle/#experimental)
+[![Build Status](https://travis-ci.org/mlr-org/mlr3learners.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3learners)
 
 Additional learners for regression and classification.
 
@@ -28,6 +32,8 @@ Featrure filters and feature selection algorithms.
 
 
 # Help wanted
+
+Open an issue in the respective project if you are interested in supporting the development.
 
 ## [mlr3viz](https://github.com/mlr-org/mlr3viz)
 

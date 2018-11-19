@@ -10,7 +10,7 @@ This page collects packages or projects which extend `mlr3`.
 
 
 `DataBackend` for [dplyr](https://cran.r-project.org/package=dplyr).
-Allows to transparently use various data storage systems, including SQL data bases, or Apache Spark or Google’s BigQuery.
+Allows tasks to transparently operate on various data storage systems, including SQL data bases, Apache Spark and Google’s BigQuery.
 
 
 ## [mlr3learners](https://github.com/mlr-org/mlr3learners)

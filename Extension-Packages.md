@@ -24,11 +24,15 @@ Additional learners for regression and classification.
 
 Pipelines and [DAGs](https://en.wikipedia.org/wiki/Directed_acyclic_graph) for preprocessing and building complex workflows.
 
+## [mlr3tuning](https://github.com/mlr-org/mlr3tuning)
+[![lifecycle](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://www.tidyverse.org/lifecycle/#experimental)
+
+Hyperparameter tuning via random search, grid search, ...
 
 ## [mlr3featsel](https://github.com/mlr-org/mlr3featsel)
 [![lifecycle](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://www.tidyverse.org/lifecycle/#experimental)
 
-Featrure filters and feature selection algorithms.
+Feature filters and feature selection algorithms.
 
 
 # Help wanted

@@ -47,9 +47,9 @@ Extensions for vizualizaton of mlr3 objects.
 
 Extensions for survival analysis.
 
-## [mlr3spatial](https://github.com/mlr-org/mlr3spatial)
+## [mlr3spatiotemporal](https://github.com/mlr-org/mlr3spatiotemporal)
 
-Extensions for spatial statistics.
+Extensions for spatiotemporal statistics.
 
 ## [mlr3cluster](https://github.com/mlr-org/mlr3cluster)
 

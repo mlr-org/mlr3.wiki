@@ -26,6 +26,8 @@ Pipelines and [DAGs](https://en.wikipedia.org/wiki/Directed_acyclic_graph) for p
 
 ## [mlr3tuning](https://github.com/mlr-org/mlr3tuning)
 [![lifecycle](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://www.tidyverse.org/lifecycle/#experimental)
+[![Travis build status](https://travis-ci.org/mlr-org/mlr3tuning.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3tuning)
+
 
 Hyperparameter tuning via random search, grid search, ...
 

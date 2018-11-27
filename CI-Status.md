@@ -1,10 +1,10 @@
-This page gives an encompassing overview over the packages in the mlr3verse.
+| Package                                                   | Status                                                                                                                  |
+| --------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| [mlr3](https://github.com/mlr-org/mlr3)                   | [![Travis](https://travis-ci.org/mlr-org/mlr3.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3)                   |
+| [mlr3misc](https://github.com/mlr-org/mlr3misc)           | [![Travis](https://travis-ci.org/mlr-org/mlr3misc.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3misc)           |
+| [paradox](https://github.com/mlr-org/paradox)             | [![Travis](https://travis-ci.org/mlr-org/paradox.svg?branch=master)](https://travis-ci.org/mlr-org/paradox)             |
+| [mlr3db](https://github.com/mlr-org/mlr3db)               | [![Travis](https://travis-ci.org/mlr-org/mlr3db.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3db)               |
+| [mlr3learners](https://github.com/mlr-org/mlr3learners)   | [![Travis](https://travis-ci.org/mlr-org/mlr3learners.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3learners)   |
+| [mlr3tuning](https://github.com/mlr-org/mlr3tuning)       | [![Travis](https://travis-ci.org/mlr-org/mlr3tuning.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3tuning)       |
 
-| Package                                                 | Status                                                                                                                |
-|---------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
-| [mlr3misc](https://github.com/mlr-org/mlr3misc)         | [![Travis](https://travis-ci.org/mlr-org/mlr3misc.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3misc)         |
-| [paradox](https://github.com/mlr-org/paradox)           | [![Travis](https://travis-ci.org/mlr-org/paradox.svg?branch=master)](https://travis-ci.org/mlr-org/paradox)           |
-| [mlr3db](https://github.com/mlr-org/mlr3db)             | [![Travis](https://travis-ci.org/mlr-org/mlr3db.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3db)             |
-| [mlr3learners](https://github.com/mlr-org/mlr3learners) | [![Travis](https://travis-ci.org/mlr-org/mlr3learners.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3learners) |
-| [mlr3tuning](https://github.com/mlr-org/mlr3tuning)     | [![Travis](https://travis-ci.org/mlr-org/mlr3tuning.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3tuning)     |  
-
+Note: CI jobs run at at least weekly via a CRON job.

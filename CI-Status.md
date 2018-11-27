@@ -1,7 +1,7 @@
 This page gives an encompassing overview over the packages in the mlr3verse.
 
 | Package                                                 | Status                                                                                                                |
-|---------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------|
+|---------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
 | [mlr3misc](https://github.com/mlr-org/mlr3misc)         | [![Travis](https://travis-ci.org/mlr-org/mlr3misc.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3misc)         |
 | [paradox](https://github.com/mlr-org/paradox)           | [![Travis](https://travis-ci.org/mlr-org/paradox.svg?branch=master)](https://travis-ci.org/mlr-org/paradox)           |
 | [mlr3db](https://github.com/mlr-org/mlr3db)             | [![Travis](https://travis-ci.org/mlr-org/mlr3db.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3db)             |

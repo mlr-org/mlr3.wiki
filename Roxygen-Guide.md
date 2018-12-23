@@ -1,22 +1,24 @@
 # R6 Classes
 
 * Document `NULL` instead of the class itself to get more flexibility. Note that you must provide `@name`.
-* Documentation contains the following elements:
-    1. Each documentation starts with an `@title` section (explicitly declaring it as title), followed by a newline.
-    2. Next comes an `@description` which describes the general purpose of the class. 
-    3. The "Usage" section must be manually created with `@section Usage`. It should contain the following information: 
-        1. If the class inherits from another class, this should be the first information.
-        2. The construction of the class, with assignment to an examplary variable.
-        3. All members, in alphabetical order. This includes active bindings. If the member is intendend to be set by the user, include an extra line with an assignment.
-        4. All methods (except `clone()`, `print()` and `format()`), in alphabetical order. Include all arguments and defaults.
-        5. All S3 methods defined for the class.
-    4. Section "Arguments". Describe each argument used in the construtctor, as right-hand side of an assignment or as an argument in a method. 
-       Include the expected class / type of each argument.
-       If you have trouble describing an argument because it has a different type in different places, try to find better names to distinguish these variables.
-    5. Section "Details". A short description for each member and each method, in the same order as listed in "Usage". Make sure to document the type or return value for members and methods, respectively.
 * Use `@keywords internal` for classes which are mostly used internally.
 * Use `@family` for all classes which belong to a common parent class, including the parent class.
 * Remember to `@include TheBaseClass.R` if the parent class lives in another file in the same package to make sure that the collation order is set correctly in `DESCRIPTION`.
+
+## Sections
+
+1. Each documentation starts with an `@title` section (explicitly declaring it as title), followed by a newline.
+2. Next comes an `@description` which describes the general purpose of the class. 
+3. The "Usage" section must be manually created with `@section Usage`. It should contain the following information: 
+    1. If the class inherits from another class, this should be the first information.
+    2. The construction of the class, with assignment to an examplary variable.
+    3. All members, in alphabetical order. This includes active bindings. If the member is intendend to be set by the user, include an extra line with an assignment.
+    4. All methods (except `clone()`, `print()` and `format()`), in alphabetical order. Include all arguments and defaults.
+    5. All S3 methods defined for the class.
+4. Section "Arguments". Describe each argument used in the construtctor, as right-hand side of an assignment or as an argument in a method. 
+    Include the expected class / type of each argument.
+    If you have trouble describing an argument because it has a different type in different places, try to find better names to distinguish these variables.
+5. Section "Details". A short description for each member and each method, in the same order as listed in "Usage". Make sure to document the type or return value for members and methods, respectively.
 
 
 ## Example Documentation
@@ -62,6 +64,7 @@
 #'
 #' @family TheBaseClass
 #'
+#' @include TheBaseClass.R
 #' @examples
 #' f = ClassFoo$new("hello", 123)
 #' f$method1(10)

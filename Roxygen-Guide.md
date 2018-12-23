@@ -5,11 +5,11 @@
     1. Each documentation starts with an `@title` section (explicitly declaring it as title), followed by a newline.
     2. Next comes an `@description` which describes the general purpose of the class. 
     3. The "Usage" section must be manually created with `@section Usage:`. 
-        a) If the class inherits from another class, this should be the first information.
-        b) The construction of the class, with assignment to an examplary variable.
-        c) All members, in alphabetical order. This includes active bindings. If the member is intendend to be set by the user, include an extra line with an assignment.
-        d) All methods (except `clone()`, `print()` and `format()`), in alphabetical order. Include all arguments and defaults.
-        e) All S3 methods defined for the class.
+        1. If the class inherits from another class, this should be the first information.
+        2. The construction of the class, with assignment to an examplary variable.
+        3. All members, in alphabetical order. This includes active bindings. If the member is intendend to be set by the user, include an extra line with an assignment.
+        4. All methods (except `clone()`, `print()` and `format()`), in alphabetical order. Include all arguments and defaults.
+        5. All S3 methods defined for the class.
     4. Section "Arguments". Each argument should contain its type / class and a short description.
        If you have trouble describing an argument because it has a different function in different methods, try to find better names for the variables.
     5. Section "Details". A short description for each member and each method, in the same order as listed in "Usage". Make sure to document the type or return value for member and methods, respectively.

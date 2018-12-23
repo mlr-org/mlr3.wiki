@@ -64,12 +64,12 @@
 #'
 #' @family TheBaseClass
 #'
-#' @include TheBaseClass.R
 #' @examples
 #' f = ClassFoo$new("hello", 123)
 #' f$method1(10)
 NULL
 
+#' @include TheBaseClass.R
 #' @export
 ClassFoo = R6Class("ClassFoo", inherit = TheBaseClass)
 ```

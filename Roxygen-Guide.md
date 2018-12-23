@@ -7,7 +7,7 @@
 
 ## Sections
 
-1. Each documentation starts with an `@title` section (explicitly declaring it as title), followed by a newline.
+1. Start with a `@title` section (explicitly declaring it as title), followed by a newline.
 2. Next comes an `@description` which describes the general purpose of the class. 
 3. The "Usage" section must be manually created with `@section Usage`. It should contain the following information: 
     1. If the class inherits from another class, this should be the first information.

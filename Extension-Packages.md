@@ -26,18 +26,18 @@ Hyperparameter tuning via random search, grid search, ...
 
 Feature filters and feature selection algorithms.
 
+## [mlr3survival](https://github.com/mlr-org/mlr3survival)
 
-# Help wanted
+Extensions for survival analysis.
 
-Open an issue in the respective project if you are interested in supporting the development.
+
+# Planned
+
+Open an issue in the respective project if you are interested in starting or supporting the development.
 
 ## [mlr3viz](https://github.com/mlr-org/mlr3viz)
 
 Extensions for vizualizaton of mlr3 objects.
-
-## [mlr3survival](https://github.com/mlr-org/mlr3survival)
-
-Extensions for survival analysis.
 
 ## [mlr3spatiotemporal](https://github.com/mlr-org/mlr3spatiotemporal)
 

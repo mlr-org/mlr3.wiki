@@ -7,6 +7,7 @@
 | [mlr3learners](https://github.com/mlr-org/mlr3learners)   | [![Travis](https://travis-ci.org/mlr-org/mlr3learners.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3learners)   |
 | [mlr3tuning](https://github.com/mlr-org/mlr3tuning)       | [![Travis](https://travis-ci.org/mlr-org/mlr3tuning.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3tuning)       |
 | [mlr3viz](https://github.com/mlr-org/mlr3viz)             | [![Travis](https://travis-ci.org/mlr-org/mlr3viz.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3viz)             |
+| [mlr3survival](https://github.com/mlr-org/mlr3survival)   | [![Travis](https://travis-ci.org/mlr-org/mlr3survival.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3survival)   |
 | [mlr3pipelines](https://github.com/mlr-org/mlr3pipelines) | [![Travis](https://travis-ci.org/mlr-org/mlr3pipelines.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3pipelines) |
 
 

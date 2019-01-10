@@ -9,6 +9,7 @@
 | [mlr3viz](https://github.com/mlr-org/mlr3viz)             | [![Travis](https://travis-ci.org/mlr-org/mlr3viz.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3viz)             |
 | [mlr3survival](https://github.com/mlr-org/mlr3survival)   | [![Travis](https://travis-ci.org/mlr-org/mlr3survival.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3survival)   |
 | [mlr3pipelines](https://github.com/mlr-org/mlr3pipelines) | [![Travis](https://travis-ci.org/mlr-org/mlr3pipelines.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3pipelines) |
+| [mlr3ordinal](https://github.com/mlr-org/mlr3ordinal) | [![Travis](https://travis-ci.org/mlr-org/mlr3ordinal.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3ordinal) |
 
 
 Note: CI jobs run at at least weekly via a CRON job.

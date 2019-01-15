@@ -18,7 +18,7 @@ Now you should have a working setup the does the following:
 1. Installs all required dependencies based on your `DESCRIPTION`
 2. Runs `R CMD check` on the package (scripts fails if errors are found)
 3. Builds a _pkgdown_ site of the package which is served from the `docs/` directory of the master branch
-4. Runs `covr::codevoc()` to calculate the code coverage of the package
+4. Runs `covr::codecov()` to calculate the code coverage of the package
 
 Doc files (`man/`, `NAMESPACE` and `DESCRIPTIPON`) are created and auto-deployed during the CI run.
 

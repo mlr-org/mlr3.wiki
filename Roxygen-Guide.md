@@ -10,11 +10,9 @@ Note that section names must always end with a `:`, otherwise they will not be r
 
 Describes how to instantiate the class. 
 To mimick R's "Usage", this section should start with a code block (three backticks) where an exemplary assignment to some variable with a short name is done:
-``
 ```
 x = MyClass$new(id, type = NULL)
 ```
-``
 In the following, refer to the instance as `x`, e.g. `x$type`.
 
 Below this block, document each argument, see below for format.

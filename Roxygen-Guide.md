@@ -6,7 +6,7 @@ This style guide describes how to properly document R6 class generators.
 
 Note that section names must always end with a `:`, otherwise they will not be rendered.
 
-### `@section Construction:"
+### `@section Construction:`
 
 Describes how to instantiate the class. 
 To mimick R's "Usage", this section should start with a code block (three backticks) where an exemplary assignment to some variable with a short name is done:
@@ -19,7 +19,7 @@ In the following, refer to the instance as `x`, e.g. `x$type`.
 
 Below this block, document each argument, see below for format.
 
-### `@section Fields:"
+### `@section Fields:`
 
 Describes member variables and active bindings.
 

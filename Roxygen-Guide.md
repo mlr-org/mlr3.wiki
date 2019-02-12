@@ -1,10 +1,25 @@
 # Documentation Style Guide
 
+This style guide describes how to properly document R6 class generators.
+
 ## Sections
 
 Note that section names must always end with a `:`, otherwise they will not be rendered.
 
-### `@section Public Members / Active Bindings:`
+### `@section Construction:"
+
+Describes how to instantiate the class. 
+To mimick R's "Usage", this section should start with a code block (three backticks) where an exemplary assignment to some variable with a short name is done:
+``
+```
+x = MyClass$new(id, type = NULL)
+```
+``
+In the following, refer to the instance as `x`, e.g. `x$type`.
+
+Below this block, document each argument, see below for format.
+
+### `@section Fields:"
 
 Describes member variables and active bindings.
 
@@ -19,11 +34,11 @@ Describes parameters in `$param_set` / `$param_vals`. Format is the same as for 
 
 ## Style guide for entities:
 
-* **slot description in `@section Public Members / Active Bindings` and `@section Param Set`**: name in backticks, followed by ` :: ` (with spaces; possibly multiple spaces for vertical alignment), followed by type description, followed by `\cr`.
+* **slot description in `@section Construction`, in `@section Fields` and `@section Param Set`**: name in backticks, followed by ` :: ` (with spaces; possibly multiple spaces for vertical alignment), followed by type description, followed by `\cr`.
 
   `` `id` :: `character(1)` \cr``
   
-  `` `output` :: [`data.table`] with columns `name`, `train`, `predict` \cr``
+  `` `output` :: [data.table] with columns "name", "train", "predict" \cr``
 
 * **method description in `@section Methods`**: function's formals in backticks, with  default values if applicable, followed by `\cr`. Class methods (usually `Class$new`) prepended with class name and dollar sign.
 
@@ -55,7 +70,7 @@ Describes parameters in `$param_set` / `$param_vals`. Format is the same as for 
 
 * **self** when referring to return value of a mutator: Backtick quoted. Otherwise use the class name instead.
 
-  ``(`character`) -> `self` ``
+  ``(`character()`) -> `self` ``
   
   ``The `Graph`'s `$id` ``, *not* `` `self$id` ``
 
@@ -79,7 +94,7 @@ Describes parameters in `$param_set` / `$param_vals`. Format is the same as for 
 
 The following should *not* be backtick-quoted:
 
-* 'named' in `` named `list` `` and similar
+* 'named' in `` named `list()` `` and similar
 * parentheses, vertical bars, arrows, equal signs in function type description
 
 The following should be linked (i.e. put in []):
@@ -88,7 +103,7 @@ The following should be linked (i.e. put in []):
 * First mention of any type / class that is not in R default packages (The "first mention" *can* be an occurrence in a type description; if the class is mentioned later it shouldn't be linked any more).
 * Every type, class, function that is not in R default packages in a member var type description or function type description.
 
-Don't link things like "character(1)" or "character" because (1) it would be silly and (2) it would lead to an inconsistent typeface.
+Don't link things like "character(1)" or "character()" because (1) it would be silly and (2) it would lead to an inconsistent typeface.
 
 ## Linking
 
@@ -119,14 +134,26 @@ Syntax
 
 ```
 #' @title <classname>
+#'
+#' @usage NULL
 #' @format {{[`R6Class`] object|Abstract [`R6Class`]}}{{ inheriting from [`<superclass>`]}}.
+#' {{@include <superclass>.R}}
 #'
 #' @description
 #' Long form description. Mentions [`PipeOp`] once. Mentions `PipeOp` twice.
 #'
 #' Another paragraph in long form description.
 #'
-#' @section Public Members / Active Bindings:
+#' @section Construction:
+#' ```
+#' cl = <classname>$new(x, y)
+#' ```
+#' * `x` :: `character`\cr
+#'   Some variable `x`, may be `NULL`.
+#' * `y` :: `numeric(1)`\cr
+#'   Some numeric variable `y`.
+#'
+#' @section Fields:
 #' * `<varname>`    :: named `list` of [`Graph`] \cr
 #'   Description of `$<varname>`. Mentions `Graph`, but doesn't link it, because
 #'   this is not the first mention of `Graph`.
@@ -135,9 +162,6 @@ Syntax
 #'   to slots.
 #'
 #' @section Methods:
-#' * `<classname>$new(x, y)` \cr
-#'   (`character` | `NULL`, `numeric(1)`) -> `self` \cr
-#'   The `$new()` method always returns `self`.
 #' * `mutate(x = default)` \cr
 #'   (`any`) -> `self` \cr
 #'   When referring to `$mutate()` and other methods, always use the dollar sign
@@ -146,10 +170,8 @@ Syntax
 #'   () -> [`PipeOp`] \cr
 #'   Description of `$produce()` function.
 #'
+#' @family mlr3pipelines backend related
+#' @export
 #' @examples
 #' g = Graph$new()
-#'
-#' @family mlr3pipelines backend related
-#' {{@include <superclass>.R}}
-#' @export
 ```

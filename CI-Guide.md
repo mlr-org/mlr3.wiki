@@ -9,7 +9,7 @@ Especially the one [listing its advantages](https://ropenscilabs.github.io/tic/a
 
 **Note: To do this, you need to have administration rights for the "mlr-org" organization.**
 
-1. Run `travis::use_tic()`. During the process, browser pages will open up, ensuring that all permissions are set correctly and all apps are authorized. Also a Personal Access Token (PAT) will be created on GitHub and stored as an encrypted variable on Travis. This avoids hitting rate limitations when accessing the GitHub API
+1. Run `travis::use_tic()`. During the process, browser pages will open up, ensuring that all permissions are set correctly and all apps are authorized. Also a Personal Access Token (PAT) will be created on GitHub and stored as an encrypted variable on Travis. This avoids hitting rate limitations when accessing the GitHub API. The access token does not need any additional rights.
 2. Copy the [`.travis.yml` file from mlr3](https://github.com/mlr-org/mlr3/blob/master/.travis.yml) and paste its content into the respective file in your package that was just created in the previous step. 
 3. Do the same for the `tic.R` file.
 

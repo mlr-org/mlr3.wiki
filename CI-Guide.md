@@ -47,7 +47,7 @@ ToDO: Provide a package that can be used as the default "template". Advantage: C
 
 Whenever a Pull Request changes content in a vignette, the changes can be preview in a fully-rendered pkgdown site.
 To enable this, follow these steps:
-1. Go Netlify and click "Create new site from git"
+1. Go to [Netlify](https://app.netlify.com/) and click "Create new site from git"
 1. Choose the repo and accept all defaults.
 1. Go to "General - Site Details" and change the site name to `<pkgname>-preview`.
 1. Go to "Build & Deploy - Continuous Deployment" and set "Build command = true" and "Publish directory = docs".

@@ -22,7 +22,7 @@ The title should be in title case:
 The usage section for R6 objects is not useful and must be suppressed.
 
 ```r
-@' @usage NULL
+#' @usage NULL
 ```
 
 ### Format 
@@ -53,9 +53,9 @@ Describes how to instantiate the class.
 To mimick R's "Usage", this section should start with a code block (three backticks) where an exemplary assignment to some variable with a short name is done:
 ```r
 #' @section Construction:
-#' \`\`\`
+#' ```
 #' t = TaskSupervised$new(id, task_type, backend, target)
-#' \`\`\`
+#' ```
 ```
 In the following, refer to the instance as `t`, e.g. `t$id`.
 
@@ -98,7 +98,7 @@ The class definition is followed by an arrow (` -> `), followed by return type.
 Use return type `self` if the method is a mutator.
 Functions without input ("nullary functions") have `()` in-type, functions with `invisible(NULL)` (e.g. `print`, `plot`) have `` `NULL` `` return type.
 
-```
+```r
 #' * `missings(cols = NULL)`\cr
 #'   `character()` -> named `integer()`\cr
 #'   Returns the number of missing values observations for each columns in `cols`.
@@ -158,7 +158,7 @@ Also consider inserting some comments.
 #' task$ncol
 ```
 
-## Style Guide
+## Text Style Guide
 
 * Refer to fields and methods with a prepended dollar sign to avoid confusion with regular variables or functions (`$id`).
 * Refer to methods with a prepended dollar and an appended empty pair of parentheses to avoid confusion with regular variables or functions (`missings()`).
@@ -167,3 +167,7 @@ Also consider inserting some comments.
     * Any type / class that is not in R default packages
     * Every type, class, function that is not in R default packages in a member var type description or function type description.
 * Don't link things like "character(1)" or "character()".
+
+## Example
+
+See [Task.R](https://github.com/mlr-org/mlr3/blob/master/R/Task.R).

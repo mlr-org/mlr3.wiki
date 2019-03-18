@@ -23,7 +23,11 @@ Describes member variables and active bindings.
 
 ### `@section Methods:`
 
-Describes public methods *and* class methods (`$new`).
+Describes public methods.
+
+### `@section S3 methods:`
+
+Describes S3 methods which are applicable on instantiated objects.
 
 ### `@section Param Set:`
 

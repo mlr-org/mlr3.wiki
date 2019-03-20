@@ -38,6 +38,7 @@ Extensions for ordinal regression.
 
 # Planned
 
+
 Open an issue in the respective project if you are interested in starting or supporting the development.
 
 ## [mlr3viz](https://github.com/mlr-org/mlr3viz)
@@ -59,3 +60,7 @@ Extensions for functional data analysis.
 ## [mlr3forecasting](https://github.com/mlr-org/mlr3forecasting)
 
 Extensions for forecasting.
+
+## [mlr3keras](https://github.com/mlr-org/mlr3keras)
+
+Extensions for deep learning via [keras](https://cran.r-project.org/package=keras).

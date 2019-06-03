@@ -6,6 +6,7 @@
 | [paradox](https://github.com/mlr-org/paradox)             | [![Travis](https://travis-ci.org/mlr-org/paradox.svg?branch=master)](https://travis-ci.org/mlr-org/paradox)             |
 | [mlr3db](https://github.com/mlr-org/mlr3db)               | [![Travis](https://travis-ci.org/mlr-org/mlr3db.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3db)               |
 | [mlr3learners](https://github.com/mlr-org/mlr3learners)   | [![Travis](https://travis-ci.org/mlr-org/mlr3learners.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3learners)   |
+| [mlr3featsel](https://github.com/mlr-org/mlr3featsel)     | [![Travis](https://travis-ci.org/mlr-org/mlr3featsel.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3featsel)     |
 | [mlr3tuning](https://github.com/mlr-org/mlr3tuning)       | [![Travis](https://travis-ci.org/mlr-org/mlr3tuning.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3tuning)       |
 | [mlr3viz](https://github.com/mlr-org/mlr3viz)             | [![Travis](https://travis-ci.org/mlr-org/mlr3viz.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3viz)             |
 | [mlr3survival](https://github.com/mlr-org/mlr3survival)   | [![Travis](https://travis-ci.org/mlr-org/mlr3survival.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3survival)   |

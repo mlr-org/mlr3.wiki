@@ -30,20 +30,18 @@ Feature filters and feature selection algorithms.
 
 Extensions for survival analysis.
 
-
 ## [mlr3ordinal](https://github.com/mlr-org/mlr3ordinal)
 
 Extensions for ordinal regression.
 
+## [mlr3viz](https://github.com/mlr-org/mlr3viz)
+
+Extensions for vizualizaton of mlr3 objects.
 
 # Planned
 
 
 Open an issue in the respective project if you are interested in starting or supporting the development.
-
-## [mlr3viz](https://github.com/mlr-org/mlr3viz)
-
-Extensions for vizualizaton of mlr3 objects.
 
 ## [mlr3spatiotemporal](https://github.com/mlr-org/mlr3spatiotemporal)
 

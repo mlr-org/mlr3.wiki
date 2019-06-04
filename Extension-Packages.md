@@ -62,3 +62,7 @@ Extensions for forecasting.
 ## [mlr3keras](https://github.com/mlr-org/mlr3keras)
 
 Extensions for deep learning via [keras](https://cran.r-project.org/package=keras).
+
+## [mlr3extralearners](https://github.com/mlr-org/mlr3extralearners)
+
+Extension to source additional learners from remote source, like GitHub.

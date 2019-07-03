@@ -65,4 +65,4 @@ Extensions for deep learning via [keras](https://cran.r-project.org/package=kera
 
 ## [mlr3extralearners](https://github.com/mlr-org/mlr3extralearners)
 
-Extension to source additional learners from remote source, like GitHub.
+Extension to source additional learners from remote sources, like GitHub.

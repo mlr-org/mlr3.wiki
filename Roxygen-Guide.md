@@ -25,7 +25,7 @@ The usage section for R6 objects is not useful and must be suppressed.
 #' @usage NULL
 ```
 
-### Format 
+### Format
 
 The format specification.
 
@@ -49,20 +49,24 @@ If the class inherits from another class which is implemented in the same packag
 
 ### Constructor
 
-Describes how to instantiate the class. 
+Describes how to instantiate the class.
 To mimick R's "Usage", this section should start with a code block (three backticks) where an exemplary assignment to some variable with a short name is done:
+
 ```r
 #' @section Construction:
+
 #' ```
 #' t = TaskSupervised$new(id, task_type, backend, target)
 #' ```
 ```
+
 In the following, refer to the instance as `t`, e.g. `t$id`.
 
 Next, each argument of the constructor needs to be documented in an itemize environment.
 The first line of each bullet point consists of the argument name in backticks, followed by the separator "::" and the expected type of the argument.
 If the argument is not type-safe, try to list all possible input types.
 Use additional lines to further describe the purpose of the argument.
+
 ```r
 #' * `id` :: `character(1)`\cr
 #'   Name of the task.
@@ -75,6 +79,7 @@ Use additional lines to further describe the purpose of the argument.
 
 Describe all fields of the R6 class, i.e. everything public which is not a function.
 This is done in the same format as the arguments in the constructor.
+
 ```r
 #' @section Fields:
 #' * `formula` :: `formula()`\cr
@@ -83,6 +88,7 @@ This is done in the same format as the arguments in the constructor.
 ```
 
 It is possible to copy over the contents of the section from another class via:
+
 ```r
 #' @inheritSection Task Fields
 ```
@@ -92,9 +98,9 @@ It is possible to copy over the contents of the section from another class via:
 Describes public methods.
 The first line in each bullet point gives the signature of the method.
 The second line contains the classes of all arguments in backticks (linked if not default R package classes; possibly with length given in parentheses if vector type).
-Alternative classes get separated by vertical bars (`|`), different arguments comma-separated, all surrounded by parentheses. 
-Spaces before and after `|`, after `,`, but not after `(` or before `)` or `,`. 
-The class definition is followed by an arrow (` -> `), followed by return type. 
+Alternative classes get separated by vertical bars (`|`), different arguments comma-separated, all surrounded by parentheses.
+Spaces before and after `|`, after `,`, but not after `(` or before `)` or `,`.
+The class definition is followed by an arrow (` -> `), followed by return type.
 Use return type `self` if the method is a mutator.
 Functions without input ("nullary functions") have `()` in-type, functions with `invisible(NULL)` (e.g. `print`, `plot`) have `` `NULL` `` return type.
 
@@ -161,7 +167,7 @@ Also consider inserting some comments.
 ## Text Style Guide
 
 * Refer to fields and methods with a prepended dollar sign to avoid confusion with regular variables or functions (`$id`).
-* Refer to methods with a prepended dollar and an appended empty pair of parentheses to avoid confusion with regular variables or functions (`missings()`).
+* Refer to methods with a prepended dollar and an appended empty pair of parentheses to avoid confusion with regular variables or functions (`$missings()`).
 * Make use of explicit links for:
     * Every function that is not an R6 method.
     * Any type / class that is not in R default packages

@@ -21,3 +21,7 @@
 <h3 align="center">
   <a href="https://github.com/mlr-org/mlr3/wiki/Roxygen-Guide">Roxygen/Documentation Guide</a>
 </h3>
+
+<h3 align="center">
+  <a href="https://www.notion.so/mlrorg/Style-Guide-740bc663207a4bbb9a457987bda6fd91">Style Guide</a>
+</h3>

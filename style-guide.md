@@ -3,9 +3,34 @@
 We mainy use Hadley's [Advanced R Style Guide](http://adv-r.had.co.nz/Style.html) with slight modifications and comments.
 
 
+
 1. **Language:**
    Code and documentation is always written in English, never in German, French or whatever.
    The same holds for file and directory names.
+
+1. **One command per line and semicolon**:
+   Put every statement / command in its own line.
+   Do not put a semicolon at the end of a statement. This is R not C.
+
+   Bad:
+   ```splus
+   x = 1;
+   x = 1; y = 2; z = 3
+  ```
+1. Name functions, variables and arguments in lowercase with a separating underscore, so `my_arg = 1; do_that(my_arg)`. But R6 class names are in camelcase, e.g. `MyNiceClass`.
+
+1. **Assignment operator:**
+   Use `=` instead of `<-` for assignments.
+
+1. **Comments:**
+   Use a single `#` (not two `##`), then one space, on the same level of indentation as
+   the code you comment, to start a comment line.
+   Usually, you should not put a comment on the same line as the code you comment.
+   Combine meaningful identifier names and well written code, which is as self-documenting as possible,
+   with short, precise lines of comments. Complicated stuff needs lengthier comments.
+   No or too few comments are bad, but too verbose or unnecessary comments are also (less) bad.
+   Usually, it is good style to prefix smaller "blocks of code", e.g., half a page of a `for` loop,
+   where you "do a certain thing" with 1-2 comment lines that explain what is going to happen now.
 
 1. **Strings**:
    Define strings with double quotes, so `"hello"` instead of `'hello'`.
@@ -18,8 +43,6 @@ We mainy use Hadley's [Advanced R Style Guide](http://adv-r.had.co.nz/Style.html
 1. **Write `1:3` instead of `c(1:3)`:**
    `1:3` is already an (integer) vector.
 
-1. **Assignment operator:**
-   Use `=` instead of `<-` for assignments.
 
 1. **`if`, `for`, `while` statements:**
    Put a single space in between `if`, `while`, `repeat` and
@@ -83,32 +106,11 @@ We mainy use Hadley's [Advanced R Style Guide](http://adv-r.had.co.nz/Style.html
    If your function is more like a procedure, i.e., it has no meaningful return value,
    return `invisible(NULL)`.
 
-1. **One command per line and semicolon**:
-   Put every statement / command in its own line.
-   Do not put a semicolon at the end of a statement. This is R not C.
-
-   Bad:
-   ```splus
-   x = 1;
-   x = 1; y = 2; z = 3
-   ```
-
 1. **Use whitespace lines to structure your code:**
    Do not put arbitrary empty lines in your code, but instead use them sparsely to structure your
    code into "blocks of actions" that make sense. Usually, you want to put at least a short comment
    line before such a block that explains its contents, see next point.
    This structuring guides the reader and allows him to catch his breath.
-
-1. **Comments:**
-   Use a single `#` (not two `##`), then one space, on the same level of indentation as
-   the code you comment, to start a comment line.
-   Usually, you should not put a comment on the same line as the code you comment.
-   Combine meaningful identifier names and well written code, which is as self-documenting as possible,
-   with short, precise lines of comments. Complicated stuff needs lengthier comments.
-   No or too few comments are bad, but too verbose or unnecessary comments are also (less) bad.
-   Usually, it is good style to prefix smaller "blocks of code", e.g., half a page of a `for` loop,
-   where you "do a certain thing" with 1-2 comment lines that explain what is going to happen now.
-
 
 1. **Code distribution in files**:
    Try to put one single function definition into one .R file. Name the file like the function.

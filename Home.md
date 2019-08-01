@@ -1,6 +1,6 @@
-# Current Status
+# General
 
-* [Extension Packages](Extension-Packages)
+* [Overview of extension packages](Extension-Packages)
 * [CI-Status](CI-Status)
 
 # Notes for Developers

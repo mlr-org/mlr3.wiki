@@ -13,10 +13,10 @@ We mainy use Hadley's [Advanced R Style Guide](http://adv-r.had.co.nz/Style.html
    Do not put a semicolon at the end of a statement. This is R not C.
 
    Bad:
-   ```splus
+```r
    x = 1;
    x = 1; y = 2; z = 3
-  ```
+```
 1. Name functions, variables and arguments in lowercase with a separating underscore, so `my_arg = 1; do_that(my_arg)`. But R6 class names are in camelcase, e.g. `MyNiceClass`.
 
 1. **Assignment operator:**
@@ -57,7 +57,7 @@ We mainy use Hadley's [Advanced R Style Guide](http://adv-r.had.co.nz/Style.html
    `else` goes on the same line as the `else`.
 
    Good:
-   ```splus
+   ```r
    if (condition) {
      ...
    }
@@ -82,7 +82,7 @@ We mainy use Hadley's [Advanced R Style Guide](http://adv-r.had.co.nz/Style.html
    ```
 
    Bad:
-   ```splus
+   ```r
    if(condition) {
      ...
    }

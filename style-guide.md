@@ -143,6 +143,4 @@ We mainy use Hadley's [Advanced R Style Guide](http://adv-r.had.co.nz/Style.html
    are able to recognize the 1% of cases where deviations are not only OK, but better.
    In case of doubt, stick to the law.
 
-1. **The existing code base always has preference:**
-   If the style of an already existing project differs from the above, stick to its style.
 

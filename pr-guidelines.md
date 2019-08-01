@@ -1,3 +1,5 @@
+# Pull Request Guide 
+
 We use a git “gatekeeper” workflow model, where every code change to the master branch, whether from the main developers or outside contributors, should be a pull request, which is then checked and possibly refined through reviews. How this works in detail is outlined below. If you have questions, feel free to ask in the tracker, we are happy to help.
 
 - Every major change to **mlr’s core system**, i.e., training, resampling, wrappers, etc, has to be **reviewed by 2 persons**.

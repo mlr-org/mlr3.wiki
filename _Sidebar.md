@@ -24,3 +24,7 @@
 <h3 align="left">
   <a href="https://github.com/mlr-org/mlr3/wiki/Style-Guide">Style Guide</a>
 </h3>
+
+<h3 align="left">
+  <a href="https://github.com/mlr-org/mlr3/wiki/Coding-Guidelines">Developer Guide</a>
+</h3>

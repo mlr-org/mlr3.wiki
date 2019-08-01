@@ -7,4 +7,5 @@
 
 * Writing [Roxygen Documentation](Roxygen-Guide)
 * [Style Guide](https://github.com/mlr-org/mlr3/wiki/Style-Guide)
++ [Developer Guide](https://github.com/mlr-org/mlr3/wiki/Coding-Guidelines)
 

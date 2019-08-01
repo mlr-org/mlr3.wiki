@@ -33,5 +33,5 @@ Notes for Developers
 </h3>
 
 <h3 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/Coding-Guidelines">Developer Guide</a>
+  <a href="https://github.com/mlr-org/mlr3/wiki/pr-guidelines">Pull Request Guide</a>
 </h3>

@@ -1,5 +1,6 @@
-We have our own style guide for all projects in the *mlr-org*.
+# Style Guide Editor Setup 
 
+We have our own style guide for all projects in the *mlr-org*.
 The sections you how you can easily use our style guide when making changes to any *mlr-org* repo using either **RStudio** or **VIM.**
 
 ## 1. RStudio

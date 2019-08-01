@@ -77,7 +77,7 @@ Use additional lines to further describe the purpose of the argument.
 
 ### Fields
 
-Describe all fields of the R6 class, i.e. everything public which is not a function.
+Describe all fields of the R6 class, in a bullet list. 
 This is done in the same format as the arguments in the constructor.
 
 ```r
@@ -89,12 +89,12 @@ This is done in the same format as the arguments in the constructor.
 
 ### Methods
 
-Describes public methods.
-The first line in each bullet point gives the signature of the method.
+Describes public methods, again as a bullet list.
+The first line in each bullet point specifies the signature of the method.
 The second line contains the classes of all arguments in backticks (linked if not default R package classes; possibly with the length given in parentheses if vector type).
-Alternative classes get separated by vertical bars (`|`), different arguments comma-separated, all surrounded by parentheses.
+Alternative types are separated by vertical bars (`|`), arguments are comma-separated, all surrounded by parentheses.
 Spaces before and after `|`, after `,`, but not after `(` or before `)` or `,`.
-The class definition is followed by an arrow (` -> `), followed by return type.
+The signature definitions ends with an arrow (` -> `), followed by return type.
 Use return type `self` if the method is a mutator.
 Functions without input ("nullary functions") have `()` in-type, functions with `invisible(NULL)` (e.g. `print`, `plot`) have `` `NULL` `` return type.
 
@@ -113,7 +113,7 @@ Functions without input ("nullary functions") have `()` in-type, functions with 
 #'   If invalid `rows` or `cols` are specified, an exception is raised.
 ```
 
-### Methods and field of superclasses
+### Fields and Methods of Superclasses
 
 Do not re-documents fields or methods of a superclass you inherit from in your current class. 
 Not manually, not by using an "inherit*" roxygen tag.
@@ -150,7 +150,10 @@ If the class is intended to be used by another package, but not by the user, add
 ### Examples
 
 Keep them simple and fast.
-Also consider inserting some comments.
+Also consider inserting some comments, but don't overdo this. 
+A good example has nearly self-documenting code with a comment header for each 3-5 line section.
+If you need to load other suggested packages in an example, load them with `library` in the beginning of the example and do not always refer to them with `::`.
+
 
 ```r
 #' # construct a new task

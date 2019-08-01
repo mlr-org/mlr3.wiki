@@ -1,5 +1,11 @@
 <img src="https://github.com/mlr-org/mlr/blob/master/man/figures/logo_navbar.png" style="width: 100%"/> 
 
+<br>
+
+<h3 align="center">
+<a href="https://github.com/mlr-org/mlr3/wiki">Wiki Home</a>
+</h3>
+
 <h2 align="left">
   General
 </h2>

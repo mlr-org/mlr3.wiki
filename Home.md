@@ -29,7 +29,7 @@ Notes for Developers
 </h3>
 
 <h3 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/Style-Guide">Style Guide</a>
+  <a href="https://github.com/mlr-org/mlr3/wiki/style-guide-editor-setup">Style Guide: Editor Setup</a>
 </h3>
 
 <h3 align="left">

@@ -12,7 +12,7 @@ We use a git “gatekeeper” workflow model, where every code change to the mas
     - Did you use the appropriate functions for argument checking (mostly named `assert_*()`) from the _checkmate_ package).
     - Please update `NEWS.md` with the respective changes.
     - Code readable, commented and follows the
-        - [Developer Guide](https://www.notion.so/65e60b65-1a2e-44e8-9a36-b72df92158ea) and
+        - [Developer Guide](https://github.com/mlr-org/mlr3/wiki/Coding-Guidelines) and
         - [Style Guide](https://github.com/mlr-org/mlr3/wiki/Style-Guide)
     - Has the documentation in **all** relevant places been adapted? This includes the tutorial.
     - Make sure that only files are changed that are related to the PR. It can happen from time to time that your editor will add/remove whitespaces or indentation automatically.

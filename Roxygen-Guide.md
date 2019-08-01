@@ -3,14 +3,14 @@
 There is no official way to document R6 classes using roxygen (as discussed [here](https://github.com/klutometis/roxygen/issues/306)).
 This style guide describes our agreement on how to document R6 classes for mlr3 packages with roxygen/markdown.
 
-Examples can be found in the [function reference](https://mlr3.mlr-org.com/reference/), the respective source files are linked at the top of the respetive manual page.
+Examples can be found in the [function reference](https://mlr3.mlr-org.com/reference/), the respective source files are linked at the top of the respective manual pages.
 
 ## Structure
 
 ### Title
 
 The title should be in title case:
-* All principial words capitalized
+* All principal words capitalized
 * Articles, conjunctions or prepositions are all lowercase
 
 ```r
@@ -64,7 +64,7 @@ In the following, refer to the instance as `t`, e.g. `t$id`.
 
 Next, each argument of the constructor needs to be documented in an itemize environment.
 The first line of each bullet point consists of the argument name in backticks, followed by the separator "::" and the expected type of the argument.
-If the argument is not type-safe, try to list all possible input types.
+If the argument is of dynamic type, try to list all possible input types.
 Use additional lines to further describe the purpose of the argument.
 
 ```r
@@ -87,17 +87,11 @@ This is done in the same format as the arguments in the constructor.
 #'   the active features of the task.
 ```
 
-It is possible to copy over the contents of the section from another class via:
-
-```r
-#' @inheritSection Task Fields
-```
-
 ### Methods
 
 Describes public methods.
 The first line in each bullet point gives the signature of the method.
-The second line contains the classes of all arguments in backticks (linked if not default R package classes; possibly with length given in parentheses if vector type).
+The second line contains the classes of all arguments in backticks (linked if not default R package classes; possibly with the length given in parentheses if vector type).
 Alternative classes get separated by vertical bars (`|`), different arguments comma-separated, all surrounded by parentheses.
 Spaces before and after `|`, after `,`, but not after `(` or before `)` or `,`.
 The class definition is followed by an arrow (` -> `), followed by return type.
@@ -118,6 +112,11 @@ Functions without input ("nullary functions") have `()` in-type, functions with 
 #'   Columns are filtered to only contain features with roles "target" and "feature".
 #'   If invalid `rows` or `cols` are specified, an exception is raised.
 ```
+
+### Methods and field of superclasses
+
+Do not re-documents fields or methods of a superclass you inherit from in your current class. 
+Not manually, not by using an "inherit*" roxygen tag.
 
 ### S3 Methods
 

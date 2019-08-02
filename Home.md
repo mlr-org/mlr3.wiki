@@ -5,7 +5,7 @@
 </h2>
 
 <h3 align="left">
-  <a href="https://www.notion.so/mlrorg/Developer-Team-and-Contributors-e2a4b78aee1f43a8b830c2ce419e68a9">Developer Team</a>
+  <a href="https://github.com/mlr-org/mlr3/wiki/Developer-Team>Developer Team</a>
 </h3>
 
 <h3 align="left">

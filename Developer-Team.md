@@ -27,8 +27,10 @@ PhD Student in Statistics at TU Dortmund. Working on mlr since 2012. For mlr3 my
 
 ***
 
-| Martin Binder |  | Core
+| [Martin Binder](http://www.compstat.statistik.uni-muenchen.de/people/binder/) | ![cat giving thumbs up](https://avatars1.githubusercontent.com/u/15801081?s=150&v=4) | Core
 | ---  | ---  | --- |
+
+PhD Scientist in the Computational Statistics working group at the Inst. for Statistics, LMU, Munich. I am the head developer of [mlr3pipelines](https://github.com/mlr-org/mlr3pipelines).
 
 ***
 

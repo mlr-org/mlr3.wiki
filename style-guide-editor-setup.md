@@ -1,23 +1,43 @@
-# Style Guide Editor Setup 
+# Style Guide: Editor Setup 
 
-We have our own style guide for all projects in the *mlr-org*.
-The sections you how you can easily use our style guide when making changes to any *mlr-org* repo using either **RStudio** or **VIM.**
+We recommend to use an editor with integrated R support.
+Some popular choices include:
 
-## 1. RStudio
+* [RStudio](https://www.rstudio.com/): Recommended if you are not already familiar with vi/emacs.
+* [vim](https://www.vim.org/)/[neovim](https://neovim.io/) with [Nvim-R](https://github.com/jalvesaq/Nvim-R) plugin
+* [emacs](https://www.gnu.org/software/emacs/) with [ESS](https://ess.r-project.org/)
 
-With an *mlr-org* project open, go to `Tools -> Project Options -> Code Editing` and set the following options:
 
-- Insert spaces for tab: 2
-- Ensure that source files end with new line: ☑
-- Strip trailing whitespace: ☑
+## Editor Config
 
-**Use the `styler` package**
+In all project, we use the following settings:
+
+* Files are stored in UTF-8
+* Unix line breaks (`\lf`/`\n`)
+* 2 Spaces for intendation, no tabs
+* Trim trailing whitespace
+
+In order to make it easier to switch back and forth between projects, these settings are also defined in configuration files in the git reposities.
+
+### RStudio
+
+All packages from the mlr3verse come with a `[pkg].Rproj` file which applies the required settings.
+
+### Other Editors
+
+Most other coding editors (including vim, emacs, sublime, atom, ...) support [EditorConfig](https://editorconfig.org/) via the `.editorconfig` file in the git root directory.
+You probably just need to install the respective plugin, and all required settings are applied accordingly.
+
+
+## Automatic Styling 
+
+### RStudio
 
 The [styler](https://github.com/r-lib/styler) package has the ability to apply the `mlr_style` to either the active file or the whole package.
 
 The easiest way to apply the style is via the RStudio-addin. By default the addin will apply the "tidyverse style". To change this behavior, you need to first install the "mlr" branch via 
 
-```
+```r
 remotes::install_github("pat-s/styler@mlr-style")
 ```
 
@@ -33,11 +53,11 @@ The setting `options(styler.addins_style_transformer = "mlr_style()")` ensures t
 
 To make this task even more convenient, we recommend to map `styler::style_active_file()` to a shortcut in RStudio. Go to `Tools -> Modify Keyboard Shortcuts` and search for "Styler". Next, click into the "Shortcut" field and press the desired key-combination you want to use. 
 
-# 2. VIM
+### vim
 
-If you are a VIM user, you can use the [ale](https://github.com/w0rp/ale) plugin to use `styler` as a "fixer".
-
-With your favorite plugin manager, set the following **plugin options**:
+Use the [ale](https://github.com/w0rp/ale) plugin to use `styler` as a "fixer".
+Install the R package with `remotes::install_github("lorenzwalthert/styler@mlr-style")`.
+Next, with your favorite plugin manager, set the following **plugin options**:
 
 ```sh
 let g:ale_fixers = {
@@ -47,10 +67,8 @@ let g:ale_fixers = {
 let g:ale_r_styler_options = 'styler::mlr_style'
 ```
 
-To apply the style guide in a R file, you need to call `:ALEFix`. This can be mapped to a binding as follows
-
+To apply the style guide in a R file, you need to call `:ALEFix`. 
+This can be mapped to a binding as follows:
 ```
 nmap <F8> <Plug>(ale_fix)
 ```
-
-**Note:** Do not forget to install `remotes::install_github("lorenzwalthert/styler@mlr-style")` before.

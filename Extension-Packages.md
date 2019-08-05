@@ -22,9 +22,13 @@ Pipelines and [DAGs](https://en.wikipedia.org/wiki/Directed_acyclic_graph) for p
 
 Hyperparameter tuning via random search, grid search, ...
 
-## [mlr3featsel](https://github.com/mlr-org/mlr3featsel)
+## [mlr3filters](https://github.com/mlr-org/mlr3filters)
 
-Feature filters and feature selection algorithms.
+Variable selection filters.
+
+## [mlr3fswrap](https://github.com/mlr-org/mlr3fswrap)
+
+Variable selection wrappers like sequential forward/backward search, exhaustive search or genetic algorithms.
 
 ## [mlr3survival](https://github.com/mlr-org/mlr3survival)
 

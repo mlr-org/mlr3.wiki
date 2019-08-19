@@ -14,4 +14,4 @@
 | [mlr3viz](https://github.com/mlr-org/mlr3viz)                       | [![Travis](https://travis-ci.org/mlr-org/mlr3viz.svg?branch=master)](https://travis-ci.org/mlr-org/mlr3viz)                       | [![CRAN](https://www.r-pkg.org/badges/version/mlr3viz)](https://cran.r-project.org/package=mlr3viz)                       |
 | [paradox](https://github.com/mlr-org/paradox)                       | [![Travis](https://travis-ci.org/mlr-org/paradox.svg?branch=master)](https://travis-ci.org/mlr-org/paradox)                       | [![CRAN](https://www.r-pkg.org/badges/version/paradox)](https://cran.r-project.org/package=paradox)                       |
 
-Note: CI jobs run at at least weekly via a CRON job.
+Note: CI jobs run daily via a CRON job.

@@ -153,7 +153,7 @@ If the class is intended to be used by another package, but not by the user, add
 Keep them simple and fast.
 Also consider inserting some comments, but don't overdo this. 
 A good example has nearly self-documenting code with a comment header for each 3-5 line section.
-If you need to load other suggested packages in an example, load them with `library` in the beginning of the example and do not always refer to them with `::`.
+If you need to load other suggested packages in an example, load them with `library()` in the beginning of the example and do not always refer to them with `::`.
 
 
 ```r
@@ -174,7 +174,7 @@ If you need to load other suggested packages in an example, load them with `libr
 * Refer to methods with a prepended dollar and an appended empty pair of parentheses to avoid confusion with regular variables or functions (`t$missings()`).
 * Make use of explicit links for:
     * Every function that is not an R6 method.
-    * Any type / class that is not in R default packages. Don't link things like "character(1)" or "character()".
+    * Any type / class that is not in R default packages. Don't link things like `character(1)` or `character()`.
     * Every type, class, function that is not in R default packages in a member variable type description or function type description.
 
 ## Example

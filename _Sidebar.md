@@ -27,7 +27,7 @@
 </h3>
 
 <h2 align="left">
-Notes for Developers
+For Developers
 </h2>
 
 <h3 align="left">

@@ -170,12 +170,12 @@ If you need to load other suggested packages in an example, load them with `libr
 ## Text Style Guide
 
 * Refer to fields and methods with a prepended dollar sign to avoid confusion with regular variables or functions (`$id`).
-* Refer to methods with a prepended dollar and an appended empty pair of parentheses to avoid confusion with regular variables or functions (`$missings()`).
+  If you have introduced a new variable in the constructor, use it before the dollar (`t$id`) to easily disambiguate objects.
+* Refer to methods with a prepended dollar and an appended empty pair of parentheses to avoid confusion with regular variables or functions (`t$missings()`).
 * Make use of explicit links for:
     * Every function that is not an R6 method.
-    * Any type / class that is not in R default packages
-    * Every type, class, function that is not in R default packages in a member var type description or function type description.
-* Don't link things like "character(1)" or "character()".
+    * Any type / class that is not in R default packages. Don't link things like "character(1)" or "character()".
+    * Every type, class, function that is not in R default packages in a member variable type description or function type description.
 
 ## Example
 

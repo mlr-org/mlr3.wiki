@@ -1,15 +1,16 @@
 # Documentation Style Guide
 
-There is no official way to document R6 classes using roxygen (as discussed [here](https://github.com/klutometis/roxygen/issues/306)).
-This style guide describes our agreement on how to document R6 classes for mlr3 packages with roxygen/markdown.
+There is no official way to document [`R6`](https://cran.r-project.org/package=R6) classes using [`roxygen2`](https://cran.r-project.org/package=roxygen2) (as discussed [here](https://github.com/klutometis/roxygen/issues/306)).
+This style guide describes our agreement on how to document R6 classes for `mlr3` packages with roxygen/markdown.
 
-Examples can be found in the [function reference](https://mlr3.mlr-org.com/reference/), the respective source files are linked at the top of the respective manual pages.
+Examples can be found in the [function reference](https://mlr3.mlr-org.com/reference/), the corresponding source files are linked at the top of the respective manual pages.
 
 ## Structure
 
 ### Title
 
-The title should be in title case:
+The title should be in title case (c.f. `tools::toTitleCase()`):
+
 * All principal words capitalized
 * Articles, conjunctions or prepositions are all lowercase
 
@@ -19,7 +20,7 @@ The title should be in title case:
 
 ### Usage
 
-The usage section for R6 objects is not useful and must be suppressed.
+The usage section for R6 objects is not useful and should be suppressed.
 
 ```r
 #' @usage NULL
@@ -29,15 +30,15 @@ The usage section for R6 objects is not useful and must be suppressed.
 
 The format specification.
 
-Base classes:
-```r
-#' @format [R6::R6Class] object.
-```
+* Base classes:
+    ```r
+    #' @format [R6::R6Class] object.
+    ```
 
-Derived classes:
-```r
-#' @format [R6::R6Class] object inheriting from [Task]/[TaskSupervised].
-```
+* Derived classes:
+    ```r
+    #' @format [R6::R6Class] object inheriting from [Task]/[TaskSupervised].
+    ```
 
 ### Includes
 

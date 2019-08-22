@@ -15,7 +15,7 @@ tab = data.frame(
     "Package" = sprintf("[%1$s](https://github.com/mlr-org/%1$s)", pkgs),
     "Status" = sprintf("[![Travis](https://travis-ci.org/mlr-org/%1$s.svg?branch=master)](https://travis-ci.org/mlr-org/%1$s)", pkgs),
     "CRAN" = sprintf("[![CRAN](https://www.r-pkg.org/badges/version/%1$s)](https://cran.r-project.org/package=%1$s)", pkgs),
-    "CRAN Checks" =  sprintf("[![CRAN Checks](https://cranchecks.info/badges/summary/%1$s)](https://cran.r-project.org/web/checks/check_results_%1$s.html)", pkgs)
+    "Checks" =  sprintf("[![CRAN Checks](https://cranchecks.info/badges/summary/%1$s)](https://cran.r-project.org/web/checks/check_results_%1$s.html)", pkgs)
 )
 knitr::kable(tab, format = "markdown")
 ```

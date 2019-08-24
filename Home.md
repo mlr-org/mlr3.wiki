@@ -16,10 +16,6 @@
   <a href="https://github.com/mlr-org/mlr3/wiki/CI-Status">CI Status Packages</a>
 </h3>
 
-<h3 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/CI-Guide">CI Setup Guide</a>
-</h3>
-
 <h2 align="left">
 Notes for Developers
 </h2>
@@ -38,4 +34,8 @@ Notes for Developers
 
 <h3 align="left">
   <a href="https://github.com/mlr-org/mlr3/wiki/pr-guidelines">Pull Request Guide</a>
+</h3>
+
+<h3 align="left">
+  <a href="https://github.com/mlr-org/mlr3/wiki/CI-Guide">CI Setup Guide</a>
 </h3>

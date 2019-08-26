@@ -4,6 +4,7 @@
 //-->
 
 ```{r echo = FALSE, results = "asis"}
+library(data.table)
 requireNamespace("knitr")
 pkgs = c(
     "mlr3", "mlr3book", "mlr3db", "mlr3filters", "mlr3learners", "mlr3misc",
@@ -11,13 +12,16 @@ pkgs = c(
     "mlr3tuning", "mlr3viz", "paradox"
 )
 
-tab = data.frame(
+tab = data.table(
     "Package" = sprintf("[%1$s](https://github.com/mlr-org/%1$s)", pkgs),
     "Status" = sprintf("[![Travis](https://travis-ci.org/mlr-org/%1$s.svg?branch=master)](https://travis-ci.org/mlr-org/%1$s)", pkgs),
     "CRAN" = sprintf("[![CRAN](https://www.r-pkg.org/badges/version/%1$s)](https://cran.r-project.org/package=%1$s)", pkgs),
     "Checks" =  sprintf("[![CRAN Checks](https://cranchecks.info/badges/summary/%1$s)](https://cran.r-project.org/web/checks/check_results_%1$s.html)", pkgs)
 )
+
+i = which(pkgs == "mlr3book")
+tab[i, c("CRAN", "Checks") := list("", "")]
 knitr::kable(tab, format = "markdown")
 ```
 
-Note: CI jobs run daily via a CRON job.
+Note: CI jobs on [Travis](https://travis-ci.org/) run daily via a CRON job.

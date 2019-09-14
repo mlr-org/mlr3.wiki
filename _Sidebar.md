@@ -39,3 +39,8 @@ For Developers
 <h3 align="left">
   <a href="https://github.com/mlr-org/mlr3/wiki/CI-Guide">CI Setup Guide</a>
 </h3>
+
+<h3 align="left">
+  <a href="https://github.com/mlr-org/mlr3/wiki/How-to:-Integrating-an-extension-package-into-the-mlr3-ecosystem">Integrate a mlr3 extension package into the ecosystem</a>
+</h3>
+

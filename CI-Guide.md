@@ -15,20 +15,28 @@ In `.travis.yml` most calls just refer to specfic `tic` calls. These `tic` comma
 
 ## mlr3
 
-The `.travis.yml` and `appeyor.yml` files should stay static. Everything is redirected to `tic.R`. For the first two, the files of [mlr3](https://github.com/mlr-org/mlr3/blob/7872931aa22deceadfe1b430f23bc6a705bf666f/.travis.yml) can be used as a template for other repos.
-The *pkgdown* site is deployed into the `gh-pages` branch. This is done via the *tic* macro `do_pkgdown()`. Option `orphan = TRUE` means that the whole branch is wiped, storing only the most recent deployment.
+The `.travis.yml` file should stay static. 
+Everything is redirected to `tic.R` which lives in [mlr-ci](https://github.com/mlr-org/mlr-ci/tree/master) and is shared across many repos via a `git submodule` approach.
+The [mlr3 .travis.yml file](https://github.com/mlr-org/mlr3/blob/7872931aa22deceadfe1b430f23bc6a705bf666f/.travis.yml) can be used as a template for other repos.
+The *pkgdown* site is deployed into the `gh-pages` branch. 
+This is done via the *tic* macro `do_pkgdown()`. Option `orphan = TRUE` means that the whole branch is wiped, storing only the most recent deployment.
 
-R CMD Check is run by macro `do_package_checks()` . The build should only fail for errors, not for warnings or notes.
+R CMD Check is run by macro `do_package_checks()` . 
+The build should fail for errors and warnings, not for notes.
 
 `tic.R`
 
-    do_package_checks(error_on = "error")
+    do_package_checks(error_on = "warning")
     
     if (ci_has_env("BUILD_PKGDOWN")) {
       do_pkgdown(orphan = TRUE)
     }
 
-For some packages containing compiled code you need to add argument `document = FALSE` to the `do_pkgdown()` macro. This has to do with an issue going back to package *pkgbuild* that has some issues with compiled code in packages. 
+Some packages of the mlr3 package family need some additional system libraries or other modifications of `tic.R` and `.travis.yml`.
+These repos therefore do not share the `tic.R` file mentioned above from the _mlr-ci_ repo but have their own distinct file.
+
+For some packages containing compiled code you need to add argument `document = FALSE` to the `do_pkgdown()` macro. 
+This has to do with an issue going back to package *pkgbuild* that has some issues with compiled code in packages. 
 See `tic.R` in [mlr3survival](https://github.com/mlr-org/mlr3survival/blob/master/tic.R) for an example. 
 The mentioned error looks as follows:
 

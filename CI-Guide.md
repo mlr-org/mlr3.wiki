@@ -17,6 +17,14 @@ In `.travis.yml` most calls just refer to specfic `tic` calls. These `tic` comma
 
 The `.travis.yml` file should stay static. 
 Everything is redirected to `tic.R` which lives in [mlr-ci](https://github.com/mlr-org/mlr-ci/tree/master) and is shared across many repos via a `git submodule` approach.
+Since the default cloning approach done by Travis [does not automatically use the latest state of the submodule repo](https://github.com/travis-ci/travis-ci/issues/7709), we need to disable the default cloning of Travis.
+Instead we use the following command manually in the `before_install` stage of `.travis.yml`:
+
+```sh
+git submodule update --init --recursive --remote
+```
+
+
 The [mlr3 .travis.yml file](https://github.com/mlr-org/mlr3/blob/7872931aa22deceadfe1b430f23bc6a705bf666f/.travis.yml) can be used as a template for other repos.
 Unfortunately, the `.travis.yml` file cannot be shared via a submodule approach and needs to be created for each repository.
 
@@ -28,11 +36,13 @@ The build should fail for errors and warnings, not for notes.
 
 `tic.R`
 
-    do_package_checks(error_on = "warning")
+```r
+do_package_checks(error_on = "warning")
     
-    if (ci_has_env("BUILD_PKGDOWN")) {
-      do_pkgdown(orphan = TRUE)
-    }
+if (ci_has_env("BUILD_PKGDOWN")) {
+  do_pkgdown(orphan = TRUE)
+}
+```
 
 Some packages of the mlr3 package family need some additional system libraries or other modifications of `tic.R` and `.travis.yml`.
 These repos therefore do not share the `tic.R` file mentioned above from the _mlr-ci_ repo but have their own distinct file.

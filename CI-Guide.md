@@ -18,6 +18,8 @@ In `.travis.yml` most calls just refer to specfic `tic` calls. These `tic` comma
 The `.travis.yml` file should stay static. 
 Everything is redirected to `tic.R` which lives in [mlr-ci](https://github.com/mlr-org/mlr-ci/tree/master) and is shared across many repos via a `git submodule` approach.
 The [mlr3 .travis.yml file](https://github.com/mlr-org/mlr3/blob/7872931aa22deceadfe1b430f23bc6a705bf666f/.travis.yml) can be used as a template for other repos.
+Unfortunately, the `.travis.yml` file cannot be shared via a submodule approach and needs to be created for each repository.
+
 The *pkgdown* site is deployed into the `gh-pages` branch. 
 This is done via the *tic* macro `do_pkgdown()`. Option `orphan = TRUE` means that the whole branch is wiped, storing only the most recent deployment.
 

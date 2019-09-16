@@ -12,7 +12,6 @@ It is easiest to call `tic::use_tic()` first and then
 - Add `TRAVIS_ACCESS_TOKEN` as an env variable to the Travis repo so that mlr3book builds are automatically triggered. To do so, install the `travis` system library, log in with `travis login --org --auto` and run `travis token`. Store the displayed token as the env variable mentioned above
 
 # Web presence
-- Copy the badges from the [mlr3 README](https://github.com/mlr-org/mlr3/blob/master/README.Rmd) and adjust the names to the one of the new repo
 - Add the repo to the Netlify DNS list using the scheme `<pkg-name.mlr.org.com`. You can simply follow the already existing entries.
 - Set a CNAME file in the Github repo under "Settings -> Github pages" pointing the new custom domain just created via Netlify
 

@@ -1,7 +1,6 @@
 This page collects packages or projects which extend `mlr3`.
 [Open an issue](https://github.com/mlr-org/mlr3/issues/new) if you are missing functionality or want your project listed here.
 
-
 # Started
 
 ## [mlr3db](https://github.com/mlr-org/mlr3db)
@@ -40,16 +39,19 @@ Extensions for ordinal regression.
 
 ## [mlr3viz](https://github.com/mlr-org/mlr3viz)
 
-Extensions for vizualizaton of mlr3 objects.
-
-# Planned
-
-
-Open an issue in the respective project if you are interested in starting or supporting the development.
+Extensions for visualization of mlr3 objects.
 
 ## [mlr3spatiotemporal](https://github.com/mlr-org/mlr3spatiotemporal)
 
-Extensions for spatiotemporal statistics.
+Extensions for spatiotemporal resampling methods.
+
+## [mlr3hyperband](https://github.com/mlr-org/mlr3hyperband)
+
+Implements the "hyperband" approach for hyperparameter tuning. 
+
+# Planned
+
+Open an issue in the respective project if you are interested in starting or supporting the development.
 
 ## [mlr3cluster](https://github.com/mlr-org/mlr3cluster)
 

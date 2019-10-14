@@ -21,6 +21,14 @@ Pipelines and [DAGs](https://en.wikipedia.org/wiki/Directed_acyclic_graph) for p
 
 Hyperparameter tuning via random search, grid search, ...
 
+## [mlr3hyperband](https://github.com/mlr-org/mlr3hyperband)
+
+Hyperparameter tuning via hyperband.
+
+## [mlr3mbo](https://github.com/mlr-org/mlr3mbo)
+
+Hyperparameter tuning via model-based optimization (a.k.a. Bayesian optimization).
+
 ## [mlr3filters](https://github.com/mlr-org/mlr3filters)
 
 Variable selection filters.

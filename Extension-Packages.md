@@ -37,13 +37,9 @@ Variable selection filters.
 
 Variable selection wrappers like sequential forward/backward search, exhaustive search or genetic algorithms.
 
-## [mlr3survival](https://github.com/mlr-org/mlr3survival)
-
-Extensions for survival analysis. Superseded by [mlr3proba](https://github.com/mlr-org/mlr3proba).
-
 ## [mlr3proba](https://github.com/mlr-org/mlr3proba)
 
-Extensions for supervised probalistic learning (supersedes [mlr3survival](https://github.com/mlr-org/mlr3survival)).
+Extensions for supervised probalistic learning (this includes survival analysis).
 
 ## [mlr3ordinal](https://github.com/mlr-org/mlr3ordinal)
 

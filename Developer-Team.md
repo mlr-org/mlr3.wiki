@@ -9,7 +9,9 @@ I am professor of computational statistics at the LMU Munich. I created mlr a lo
 | Michel Lang | ![](https://i.imgur.com/qQOjzx3.jpg) | Core
 | ---  | ---  | --- |
 
-I am a postdoc at the TU Dortmund and one of the main developers of mlr. I've worked on many internal parts of mlr and started to implement support for survival analysis.
+I am a postdoc at the TU Dortmund and one of the main developers of mlr. 
+I've worked on many internal parts of mlr and started to implement support for survival analysis.
+Now main developer of mlr3.
 
 ***
 

@@ -9,7 +9,7 @@ We use a git "gatekeeper" workflow model, where every code change to the master 
     - Did you document all arguments and return values, including their types? 
     - For new algorithms: Did you include a reference to the paper that explains the method?
     - Please include examples on how the new function can be used in the documentation.
-    - Did you use the appropriate functions for argument checking (mostly named `assert_*()`) from the _checkmate_ package).
+    - Did you use the appropriate functions for argument checking (mostly named `assert_*()`) from the [checkmate](https://CRAN.R-project.org/package=checkmate) package)?
     - Please update `NEWS.md` with the respective changes.
     - Code readable, commented and follows the [Style Guide](https://github.com/mlr-org/mlr3/wiki/Style-Guide).
     - Has the documentation in **all** relevant places been adapted? This includes the tutorial.

@@ -33,7 +33,7 @@ For Developers
 </h3>
 
 <h3 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/Style-Guide">Style Guide Rules</a>
+  <a href="https://github.com/mlr-org/mlr3/wiki/Style-Guide">Style Guide</a>
 </h3>
 
 <h3 align="left">

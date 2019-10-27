@@ -11,9 +11,7 @@ We use a git "gatekeeper" workflow model, where every code change to the master 
     - Please include examples on how the new function can be used in the documentation.
     - Did you use the appropriate functions for argument checking (mostly named `assert_*()`) from the _checkmate_ package).
     - Please update `NEWS.md` with the respective changes.
-    - Code readable, commented and follows the
-        - [Developer Guide](https://github.com/mlr-org/mlr3/wiki/Coding-Guidelines) and
-        - [Style Guide](https://github.com/mlr-org/mlr3/wiki/Style-Guide)
+    - Code readable, commented and follows the [Style Guide](https://github.com/mlr-org/mlr3/wiki/Style-Guide).
     - Has the documentation in **all** relevant places been adapted? This includes the tutorial.
     - Make sure that only files are changed that are related to the PR. It can happen from time to time that your editor will add/remove whitespaces or indentation automatically.
     - Make sure that no spelling errors are in the documentation. Run a spell checker (in RStudio you can use F7)
@@ -21,4 +19,4 @@ We use a git "gatekeeper" workflow model, where every code change to the master 
 ## General rules
 
 - Use a proper editor for programming. Like vim, emacs, sublime, RStudio.
-- Read and follow the [Style Guide] and [Editor Setup].
+- Read and follow the [Style Guide](https://github.com/mlr-org/mlr3/wiki/Style-Guide) and [Editor Setup](https://github.com/mlr-org/mlr3/wiki/Editor-Setup).

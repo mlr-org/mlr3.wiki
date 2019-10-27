@@ -1,4 +1,4 @@
-<img src="https://github.com/mlr-org/mlr/blob/master/man/figures/logo_navbar.png" style="width: 100%"/> 
+<img src="https://github.com/mlr-org/mlr/blob/master/man/figures/logo_navbar.png" style="width: 100%"/>
 
 <h2 align="left">
   General
@@ -31,7 +31,7 @@ For Developers
 </h3>
 
 <h3 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/style-guide-editor-setup">Style Guide: Editor Setup</a>
+  <a href="https://github.com/mlr-org/mlr3/wiki/Editor-Setup">Editor Setup</a>
 </h3>
 
 <h3 align="left">

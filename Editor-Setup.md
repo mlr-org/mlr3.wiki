@@ -1,5 +1,3 @@
-# Style Guide: Editor Setup 
-
 We recommend to use an editor with integrated R support.
 Some popular choices include:
 

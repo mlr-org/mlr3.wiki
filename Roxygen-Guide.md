@@ -1,6 +1,4 @@
-# Documentation Style Guide
-
-There is no official way to document [`R6`](https://cran.r-project.org/package=R6) classes using [`roxygen2`](https://cran.r-project.org/package=roxygen2) (as discussed [here](https://github.com/klutometis/roxygen/issues/306)).
+There has been no official way to document [`R6`](https://cran.r-project.org/package=R6) classes using [`roxygen2`](https://cran.r-project.org/package=roxygen2) as we started `mlr3`.
 This style guide describes our agreement on how to document R6 classes for `mlr3` packages with roxygen/markdown.
 
 Examples can be found in the [function reference](https://mlr3.mlr-org.com/reference/), the corresponding source files are linked at the top of the respective manual pages.

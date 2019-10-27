@@ -9,8 +9,14 @@
 </h3>
 
 <h3 align="left">
+  <a href="https://github.com/mlr-org/mlr3/wiki/FAQ">FAQ/a>
+</h3>
+
+<h3 align="left">
   <a href="https://github.com/mlr-org/mlr3/wiki/Extension-Packages">Extension Packages</a>
 </h3>
+
+
 
 <h3 align="left">
   <a href="https://github.com/mlr-org/mlr3/wiki/CI-Status">CI Status Packages</a>

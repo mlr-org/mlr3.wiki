@@ -43,5 +43,5 @@ For Developers
 </h3>
 
 <h3 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/Integrating-Ecosystem">Integrating a mlr3 extension package into the ecosystem</a>
+  <a href="https://github.com/mlr-org/mlr3/wiki/Integrating-Ecosystem">Integrate extension packages</a>
 </h3>

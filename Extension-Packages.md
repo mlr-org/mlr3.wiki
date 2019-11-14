@@ -1,12 +1,17 @@
 This page collects packages or projects which extend `mlr3`.
-[Open an issue](https://github.com/mlr-org/mlr3/issues/new) if you are missing functionality or want your project listed here.
+[Open an issue](https://github.com/mlr-org/mlr3/issues/new) if you want your project listed here.
+
+# Overview
+
+See [this figure](https://raw.githubusercontent.com/mlr-org/mlr3/master/man/figures/mlr3verse.svg?sanitize=true) for an encompassing overview.
+
 
 # Started
 
 ## [mlr3db](https://github.com/mlr-org/mlr3db)
 
 `DataBackend` for [dplyr](https://cran.r-project.org/package=dplyr).
-Allows tasks to transparently operate on various data storage systems, including SQL data bases, Apache Spark and Google’s BigQuery.
+Allow tasks to transparently operate on various data storage systems, including SQL data bases, Apache Spark and Google’s BigQuery.
 
 
 ## [mlr3learners](https://github.com/mlr-org/mlr3learners)
@@ -39,7 +44,7 @@ Variable selection wrappers like sequential forward/backward search, exhaustive 
 
 ## [mlr3proba](https://github.com/mlr-org/mlr3proba)
 
-Extensions for supervised probalistic learning (this includes survival analysis).
+Extensions for supervised probabilistic learning (this includes survival analysis).
 
 ## [mlr3ordinal](https://github.com/mlr-org/mlr3ordinal)
 
@@ -51,7 +56,7 @@ Extensions for visualization of mlr3 objects.
 
 ## [mlr3spatiotemporal](https://github.com/mlr-org/mlr3spatiotemporal)
 
-Extensions for spatiotemporal resampling methods.
+Extensions for spatio-temporal resampling methods.
 
 ## [mlr3hyperband](https://github.com/mlr-org/mlr3hyperband)
 

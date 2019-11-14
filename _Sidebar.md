@@ -19,7 +19,7 @@
 
 
 <h3 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/CI-Status">CI Status Packages</a>
+  <a href="https://github.com/mlr-org/mlr3/wiki/CI-Status">CI Status</a>
 </h3>
 
 <h2 align="left">

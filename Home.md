@@ -1,5 +1,3 @@
-<img src="https://github.com/mlr-org/mlr3/blob/master/man/figures/logo.svg" style="width: 100%"/> 
-
 <h2 align="left">
   General
 </h2>

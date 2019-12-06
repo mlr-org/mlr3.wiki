@@ -1,3 +1,36 @@
+## `styler` "mlr-style"
+
+We have our own "mlr-style" which can be automatically applied to code via the [styler](https://styler.r-lib.org/) package.
+
+Follow these steps to format your code:
+
+1. Install {styler} (`remotes::install_github("pat-s/styler@mlr-style")`)
+2. Apply the style either
+
+	2.1 to the whole package: `styler::style_pkg(style = styler::mlr_style)`
+
+    2.2 to a specific file: `styler::style_file(<file>, style = styler::mlr_style)`
+
+    2.3 use the RStudio addin to style the "active file"
+
+When using 2.3, make sure you've set the following option in `.Rprofile`:
+
+```r
+options(styler.addins_style_transformer = "mlr_style()")
+```
+
+You can make this more dynamic with the following
+
+```r
+if (grepl("mlr", getwd()) || grepl("paradox", getwd())) {
+  options(styler.addins_style_transformer = "mlr_style()")
+}
+```
+
+This setting uses the default `tidyverse_style` for all projects expect the ones that inherit "mlr" in the name.
+
+## Theoretical style guide
+
 We mainly use Hadley's [Advanced R Style Guide](http://adv-r.had.co.nz/Style.html) with slight modifications and comments.
 
 ### 1. Language:

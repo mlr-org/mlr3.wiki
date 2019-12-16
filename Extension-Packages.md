@@ -62,6 +62,10 @@ Extensions for resampling spatio-temporal tasks.
 
 Implements the "hyperband" approach for hyperparameter tuning. 
 
+## [mlr3verse](https://github.com/mlr-org/mlr3verse)
+
+Meta-package for installing/loading mlr3 core packages.
+
 # Planned
 
 Open an issue in the respective project if you are interested in starting or supporting the development.

@@ -54,9 +54,9 @@ Extensions for ordinal regression.
 
 Extensions for visualization of mlr3 objects.
 
-## [mlr3spatiotemporal](https://github.com/mlr-org/mlr3spatiotemporal)
+## [mlr3spatiotempcv](https://github.com/mlr-org/mlr3spatiotempcv)
 
-Extensions for spatio-temporal resampling methods.
+Extensions for resampling spatio-temporal tasks.
 
 ## [mlr3hyperband](https://github.com/mlr-org/mlr3hyperband)
 

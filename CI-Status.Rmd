@@ -7,9 +7,9 @@
 library(data.table)
 requireNamespace("knitr")
 pkgs = c(
-    "mlr3", "mlr3book", "mlr3db", "mlr3filters", "mlr3hyperband", "mlr3learners", "mlr3measures", 
-    "mlr3misc", "mlr3ordinal", "mlr3pipelines", "mlr3proba", "mlr3spatiotempcv", 
-    "mlr3tuning", "mlr3viz", "paradox"
+    "mlr3", "mlr3book", "mlr3db", "mlr3filters", "mlr3hyperband", "mlr3fselect", "mlr3learners", 
+    "mlr3mbo", "mlr3measures", "mlr3misc", "mlr3ordinal", "mlr3pipelines", "mlr3proba", "mlr3spatiotempcv", 
+    "mlr3tuning", "mlr3verse", "mlr3viz", "paradox"
 )
 
 tab = data.table(

@@ -38,7 +38,7 @@ Hyperparameter tuning via model-based optimization (a.k.a. Bayesian optimization
 
 Variable selection filters.
 
-## [mlr3fswrap](https://github.com/mlr-org/mlr3fswrap)
+## [mlr3fselect](https://github.com/mlr-org/mlr3fselect)
 
 Variable selection wrappers like sequential forward/backward search, exhaustive search or genetic algorithms.
 

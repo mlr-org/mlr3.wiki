@@ -52,15 +52,11 @@ Extensions for ordinal regression.
 
 ## [mlr3viz](https://github.com/mlr-org/mlr3viz)
 
-Extensions for visualization of mlr3 objects.
+Visualization of mlr3 objects.
 
 ## [mlr3spatiotempcv](https://github.com/mlr-org/mlr3spatiotempcv)
 
 Extensions for resampling spatio-temporal tasks.
-
-## [mlr3hyperband](https://github.com/mlr-org/mlr3hyperband)
-
-Implements the "hyperband" approach for hyperparameter tuning. 
 
 ## [mlr3verse](https://github.com/mlr-org/mlr3verse)
 
@@ -68,7 +64,7 @@ Meta-package for installing/loading mlr3 core packages.
 
 ## [mlr3forecasting](https://github.com/mlr-org/mlr3forecasting)
 
-Extensions for forecasting.
+Extensions for time-series forecasting.
 
 ## [mlr3keras](https://github.com/mlr-org/mlr3keras)
 

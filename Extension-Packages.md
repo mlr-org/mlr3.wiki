@@ -66,6 +66,15 @@ Implements the "hyperband" approach for hyperparameter tuning.
 
 Meta-package for installing/loading mlr3 core packages.
 
+## [mlr3forecasting](https://github.com/mlr-org/mlr3forecasting)
+
+Extensions for forecasting.
+
+## [mlr3keras](https://github.com/mlr-org/mlr3keras)
+
+Extensions for deep learning via [keras](https://cran.r-project.org/package=keras).
+
+
 # Planned
 
 Open an issue in the respective project if you are interested in starting or supporting the development.
@@ -77,14 +86,6 @@ Extensions for cluster analysis.
 ## [mlr3fda](https://github.com/mlr-org/mlr3fda)
 
 Extensions for functional data analysis.
-
-## [mlr3forecasting](https://github.com/mlr-org/mlr3forecasting)
-
-Extensions for forecasting.
-
-## [mlr3keras](https://github.com/mlr-org/mlr3keras)
-
-Extensions for deep learning via [keras](https://cran.r-project.org/package=keras).
 
 ## [mlr3extralearners](https://github.com/mlr-org/mlr3extralearners)
 

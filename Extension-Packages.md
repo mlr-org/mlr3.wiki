@@ -14,8 +14,8 @@ Additional data sets (and tasks).
 
 ## [mlr3db](https://github.com/mlr-org/mlr3db)
 
-`DataBackend` for [dplyr](https://cran.r-project.org/package=dplyr).
-Allow tasks to transparently operate on various data storage systems, including SQL data bases, Apache Spark and Google’s BigQuery.
+`DataBackend` for [dbplyr](https://cran.r-project.org/package=dbplyr).
+Allow tasks to transparently operate on various data storage systems, including SQL data bases, Apache Spark or Google's BigQuery.
 
 ## [mlr3filters](https://github.com/mlr-org/mlr3filters)
 
@@ -43,7 +43,7 @@ Meta-package for installing and loading released core packages.
 
 ## [mlr3viz](https://github.com/mlr-org/mlr3viz)
 
-Visualization of `mlr3` objects.
+Visualization via [ggplot2](https://cran.r-project.org/package=ggplot2)'s `autoplot()` function.
 
 
 # In Development

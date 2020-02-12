@@ -17,6 +17,10 @@ Additional data sets (and tasks).
 `DataBackend` for [dplyr](https://cran.r-project.org/package=dplyr).
 Allow tasks to transparently operate on various data storage systems, including SQL data bases, Apache Spark and Google’s BigQuery.
 
+## [mlr3filters](https://github.com/mlr-org/mlr3filters)
+
+Variable selection filters.
+
 ## [mlr3learners](https://github.com/mlr-org/mlr3learners)
 
 Additional learners for regression and classification.
@@ -25,17 +29,13 @@ Additional learners for regression and classification.
 
 Pipelines and [DAGs](https://en.wikipedia.org/wiki/Directed_acyclic_graph) for preprocessing and building complex workflows.
 
-## [mlr3tuning](https://github.com/mlr-org/mlr3tuning)
-
-Hyperparameter tuning via random search, grid search, ...
-
-## [mlr3filters](https://github.com/mlr-org/mlr3filters)
-
-Variable selection filters.
-
 ## [mlr3proba](https://github.com/mlr-org/mlr3proba)
 
 Extensions for supervised probabilistic learning (this includes survival analysis).
+
+## [mlr3tuning](https://github.com/mlr-org/mlr3tuning)
+
+Hyperparameter tuning via random search, grid search, ...
 
 ## [mlr3verse](https://github.com/mlr-org/mlr3verse)
 

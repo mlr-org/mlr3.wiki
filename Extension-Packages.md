@@ -85,10 +85,15 @@ Extensions for resampling spatio-temporal tasks.
 
 Open an issue in the respective project if you are interested in starting or supporting the development.
 
+## [mlr3extralearners](https://github.com/mlr-org/mlr3extralearners)
+
+Extension to source and manage additional learners from the [mlr3learners organization](https://github.com/mlr3learners) on GitHub.
+
 ## [mlr3fda](https://github.com/mlr-org/mlr3fda)
 
 Extensions for functional data analysis.
 
-## [mlr3extralearners](https://github.com/mlr-org/mlr3extralearners)
 
-Extension to source and manage additional learners from the [mlr3learners organization](https://github.com/mlr3learners) on GitHub.
+## [mlr3multilabel](https://github.com/mlr-org/mlr3multilabel)
+
+Extensions for multilabel classification.

@@ -5,23 +5,43 @@
 
 ```{r echo = FALSE, results = "asis"}
 library(data.table)
+library(mlr3misc)
 requireNamespace("knitr")
-pkgs = c(
-    "mlr3", "mlr3book", "mlr3db", "mlr3filters", "mlr3hyperband", "mlr3fselect", "mlr3learners", 
-    "mlr3mbo", "mlr3measures", "mlr3misc", "mlr3ordinal", "mlr3pipelines", "mlr3proba", "mlr3spatiotempcv", 
-    "mlr3tuning", "mlr3verse", "mlr3viz", "paradox"
+
+tab = rowwise_table(
+    ~id,                ~gh_action,
+    "mlr3",             TRUE,
+    "mlr3book",         FALSE,
+    "mlr3db",           TRUE,
+    "mlr3filters",      FALSE,
+    "mlr3hyperband",    FALSE,
+    "mlr3fselect",      FALSE,
+    "mlr3learners",     TRUE,
+    "mlr3mbo",          FALSE,
+    "mlr3measures",     TRUE,
+    "mlr3misc",         TRUE,
+    "mlr3ordinal",      FALSE,
+    "mlr3pipelines",    FALSE,
+    "mlr3proba",        FALSE,
+    "mlr3spatiotempcv", FALSE,
+    "mlr3tuning",       TRUE,
+    "mlr3verse",        FALSE,
+    "mlr3viz",          TRUE,
+    "paradox",          TRUE
 )
 
-tab = data.table(
-    "Package" = sprintf("[%1$s](https://github.com/mlr-org/%1$s)", pkgs),
-    "Status" = sprintf("[![Travis](https://travis-ci.org/mlr-org/%1$s.svg?branch=master)](https://travis-ci.org/mlr-org/%1$s)", pkgs),
-    "CRAN" = sprintf("[![CRAN](https://www.r-pkg.org/badges/version-ago/%1$s)](https://cran.r-project.org/package=%1$s)", pkgs),
-    "Checks" =  sprintf("[![CRAN Checks](https://cranchecks.info/badges/summary/%1$s)](https://cran.r-project.org/web/checks/check_results_%1$s.html)", pkgs),
-    key = "Package"
-)
+tab[, Package := sprintf("[%1$s](https://github.com/mlr-org/%1$s)", id)]
+
+tab[, Status := sprintf("[![Travis](https://travis-ci.org/mlr-org/%1$s.svg?branch=master)](https://travis-ci.org/mlr-org/%1$s)", id)]
+tab[gh_action == TRUE, Status := sprintf("[![R build status](https://github.com/mlr-org/%s/workflows/R-CMD-check/badge.svg)](https://github.com/mlr-org/mlr3/actions)", id)]
+
+tab[, CRAN := sprintf("[![CRAN](https://www.r-pkg.org/badges/version-ago/%1$s)](https://cran.r-project.org/package=%1$s)", id)]
+
+tab[, Checks := sprintf("[![CRAN Checks](https://cranchecks.info/badges/summary/%1$s)](https://cran.r-project.org/web/checks/check_results_%1$s.html)", id)]
 
 i = grepl("[mlr3book]", tab$Package, fixed = TRUE)
 tab[i, c("CRAN", "Checks") := list("", "")]
+tab = remove_named(tab[order(id)], c("id", "gh_action"))
 knitr::kable(tab, format = "markdown")
 ```
 

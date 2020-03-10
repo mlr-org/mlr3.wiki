@@ -33,7 +33,7 @@ tab = rowwise_table(
 tab[, Package := sprintf("[%1$s](https://github.com/mlr-org/%1$s)", id)]
 
 tab[, Status := sprintf("[![Travis](https://travis-ci.org/mlr-org/%1$s.svg?branch=master)](https://travis-ci.org/mlr-org/%1$s)", id)]
-tab[gh_action == TRUE, Status := sprintf("[![R build status](https://github.com/mlr-org/%s/workflows/R-CMD-check/badge.svg)](https://github.com/mlr-org/mlr3/actions)", id)]
+tab[gh_action == TRUE, Status := sprintf("[![R build status](https://github.com/mlr-org/%1$s/workflows/R-CMD-check/badge.svg)](https://github.com/mlr-org/%1$s/actions)", id)]
 
 tab[, CRAN := sprintf("[![CRAN](https://www.r-pkg.org/badges/version-ago/%1$s)](https://cran.r-project.org/package=%1$s)", id)]
 

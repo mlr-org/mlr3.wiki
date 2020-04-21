@@ -76,6 +76,10 @@ Hyperparameter tuning via model-based optimization (a.k.a. Bayesian optimization
 
 Extensions for ordinal regression.
 
+## [mlr3oml](https://github.com/mlr-org/mlr3oml)
+
+Integration with [OpenML](https://openml.org).
+
 ## [mlr3spatiotempcv](https://github.com/mlr-org/mlr3spatiotempcv)
 
 Extensions for resampling spatio-temporal tasks.

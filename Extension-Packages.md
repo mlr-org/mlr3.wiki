@@ -25,6 +25,11 @@ Variable selection filters.
 
 Additional learners for regression and classification.
 
+## [mlr3measures](https://github.com/mlr-org/mlr3measures)
+
+Many classification and regression performance measures, implemented as simple functions.
+Package comes with very few dependencies so it can easily be used in third-party packages.
+
 ## [mlr3pipelines](https://github.com/mlr-org/mlr3pipelines)
 
 Pipelines and [DAGs](https://en.wikipedia.org/wiki/Directed_acyclic_graph) for preprocessing and building complex workflows.

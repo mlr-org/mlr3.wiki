@@ -1,149 +1,161 @@
-We will probably change our documentation to `roxygen2` as it supports `R6` now.
+This guide shows how to document `R6` objects using `roxygen2`.
+In case of differences within different packages regarding style, always stick with the style of the `mlr3` core package.
 
-## Transition
+The following examples use the `Param` class of the `paradox` package.
 
-The old documentation style and the new R6 style aren't too dissimilar.
-To convert any old documentation to the new style, you want to work top-to-bottom.
-Start with the class title and description and follow this example:
+### Top-Level
+
+Start with the `@title`, followed by the `@description` (note that `@usage` and `@format` tags are not needed):
 
 ```r
-#' @title Abstract Terminator Class
-#'
-#' @usage NULL
-#' @format [R6::R6Class] object.
-#' @include mlr_terminators.R
+#' @title Param Object
 #'
 #' @description
-#' Abstract `Terminator` class that implements the base functionality each terminator must provide.
-#' A terminator is an object that determines when to stop the tuning.
-#'
+#' Abstract base class for parameters.
 ```
 
-The old style already contains all the information needed to document it with the new style.
-Simply remove the tags and you're done!
-The first line is automatically the class title and any following line thats not in another section will be the description.
-Make sure to remove the `@usage` and `@format` tags since they are no longer needed.
-Move any includes down to the end of the first Roxygen block to avoid it being recognized as the description.
+After the `@description` you should put the `S3 methods` section, and the `@include`, `@family`, `@export` and `@example` parts (if applicable).
+
+All other parts of the documentation (i.e., `Construction`, `Fields`, `Active Bindings`, `Methods`) will be moved directly above the matching `R` code as done in the following sections.
+
+### Construction
+
+Note that each parameter (`@param`) must be specified via its `<name>` (e.g., `special_vals`) followed by its `(<type>)` in parentheses (e.g., ``(`list()`)``, or `([Param])`). Then break the line using `\cr` followed by two spaces indentation and the description of this parameter (e.g., `Arbitrary special values this parameter is allowed to take, to make it...`):
 
 ```r
-#' Abstract Terminator Class
-#'
-#' Abstract `Terminator` class that implements the base functionality each terminator must provide.
-#' A terminator is an object that determines when to stop the tuning.
-```
-
-Below that in the file will be documentation for the constructor, fields and methods.
-
-```r
-#' @section Construction:
-#' ```
-#' t = Terminator$new(param_set = ParamSet$new())
-#' ```
-#' * `param_set` :: [paradox::ParamSet]\cr
-#'   Set of control parameters for terminator.
-#'
-#' @section Fields:
-#'
-#' * `param_set` :: [paradox::ParamSet]; from construction.
-#'
-#' @section Methods:
-#' * `is_terminated(instance)`\cr
-#'   [TuningInstance] -> `logical(1)`\cr
-#'   Is `TRUE` iff the termination criterion is positive, and `FALSE` otherwise.
-#'   Must be implemented in each subclass.
-```
-
-Make sure to move these to the correct place in the file (before the constructor, field, method, respectively).
-Documentation for fields and active bindings will need to use the @field tag whereas the constructor and methods will need to document all of their parameters and the return value.
-Make sure to include the expected type of the value by using this format:
-
-```r
-#' @param <name> <type> :: <description>
-```
-
-Afterwards your class documentation should look like this:
-
-```r
-Terminator = R6Class("Terminator",
+Param = R6Class("Param",
   public = list(
-    #' @field param_set `param_set` :: [paradox::ParamSet]; from construction.
-    param_set = NULL,
 
-    #' @param param_set [paradox::ParamSet] :: Set of control parameters for terminator.
-    initialize = function(param_set = ParamSet$new()) {
-      self$param_set = assert_param_set(param_set)
+    ...
+
+    #' @description
+    #' Creates a new instance of this [R6][R6::R6Class] class.
+    #'
+    #' Note that this object is typically constructed via derived classes,
+    #' e.g., [ParamDbl].
+    #'
+    #' @param id (`character(1)`)\cr
+    #'   Identifier of the object.
+    #' @param special_vals (`list()`)\cr
+    #'   Arbitrary special values this parameter is allowed to take, to make it
+    #'   feasible. This allows extending the domain of the parameter. Note that
+    #'   these values are only used in feasibility checks, neither in generating
+    #'   designs nor sampling.
+    #' @param default (`any`)\cr
+    #'   Default value. Can be from the domain of the parameter or an element of
+    #'   `special_vals`. Has value [NO_DEF] if no default exists. `NULL` can be a
+    #'   valid default.
+    #' @param tags (`character()`)\cr
+    #'   Arbitrary tags to group and subset parameters. Some tags serve a special
+    #'   purpose:\cr
+    #'   * `"required"` implies that the parameters has to be given when setting
+    #'     `values` in [ParamSet].
+    initialize = function(id, special_vals, default, tags) {
+      ...
     },
 
-    format = function() {
-      sprintf("<%s>", class(self)[1L])
-    },
+    ...
+ ),
 
-    print = function() {
-      catf(self$format())
-      catf(str_indent("* Parameters:", as_short_string(self$param_set$values)))
-    },
-
-    #' Is `TRUE` iff the termination criterion is positive, and `FALSE` otherwise.
-    #' Must be implemented in each subclass.
-    #' @param instance [TuningInstance]
-    #' @return logical
-    is_terminated = function(instance) TRUE # overwrite in subclasses
-  )
-)
+ ...
 ```
 
-Leave the `@family` and `@export` tags as they were.
+### Fields and Active Bindings
+
+Fields and Active Bindings are documented directly above the matching `R` code resulting in them being differentiated automatically.
+
+You may stumble across the case that you have to document a Field that was set during construction and the documentation of this Field would be identical to documentation of the parameter of the construction. To prevent too much redundancy here, keep the description of such Fields short (and document everything important within the documentation of the parameter of the construction). Each Field must again be specified via its `<name>` (e.g., `special_vals`) followed by the `(<type>)` in parentheses (e.g., ``(`list()`)``). Then break the line using `\cr` followed by a description (no indentation here) of this Field (e.g., `Arbitrary special values this parameter is allowed to take.`):
 
 ```r
-#' @family Terminator
-#' @export
-```
-
-In the end, your class should look a little something like this (summary):
-
-```r
-#' Abstract Terminator Class
-#'
-#' Abstract `Terminator` class that implements the base functionality each terminator must provide.
-#' A terminator is an object that determines when to stop the tuning.
-#'
-#' Termination of tuning works as follows:
-#' * Evaluations in a tuner are performed in batches.
-#' * Before and after each batch evaluation, the [Terminator] is checked, and if it is positive, we stop.
-#' * The tuning algorithm itself might decide not to produce any more points, or even might decide to do a smaller batch in its last evaluation.
-#'
-#' Therefore the following note seems in order:
-#' While it is definitely possible to execute a fine-grained control for termination, and for many tuners we can specify exactly when to stop,
-#' it might happen that too few or even too many evaluations are performed, especially if multiple points are evaluated in a single batch (c.f. batch size parameter of many tuners).
-#' So it is advised to check the size of the returned archive, in particular if you are benchmarking multiple tuners.
-#'
-#' @include mlr_terminators.R
-#' @family Terminator
-#' @export
-Terminator = R6Class("Terminator",
+Param = R6Class("Param",
   public = list(
-    #' @field param_set [paradox::ParamSet] :: From construction.
-    param_set = NULL,
+    #' @field id (`character(1)`)\cr
+    #' Identifier of the object.
+    id = NULL,
+  
+    #' @field special_vals (`list()`)\cr
+    #' Arbitrary special values this parameter is allowed to take.
+    special_vals = NULL,
+  
+    #' @field default (`any`)\cr
+    #' Default value.
+    default = NULL,
+  
+    #' @field tags (`character()`)\cr
+    #' Arbitrary tags to group and subset parameters.
+    tags = NULL,
+  
+    ...
+  ),
 
-    #' @param param_set [paradox::ParamSet] :: Set of control parameters for terminator.
-    initialize = function(param_set = ParamSet$new()) {
-      self$param_set = assert_param_set(param_set)
-    },
-
-    format = function() {
-      sprintf("<%s>", class(self)[1L])
-    },
-
-    print = function() {
-      catf(self$format())
-      catf(str_indent("* Parameters:", as_short_string(self$param_set$values)))
-    },
-
-    #' Is `TRUE` iff the termination criterion is positive, and `FALSE` otherwise.
-    #' Must be implemented in each subclass.
-    #' @param instance [TuningInstance]
-    #' @return logical
-    is_terminated = function(instance) TRUE # overwrite in subclasses
-  )
-)
+  ...
 ```
+
+The same documentation style holds for Active Bindings:
+
+```r
+
+  ...
+
+  active = list(
+    #' @field class (`character(1)`)\cr
+    #' R6 class name. Read-only.
+    class = function() class(self)[[1L]],
+  
+    #' @field is_number (`logical(1)`)\cr
+    #' `TRUE` if the parameter is of type `"dbl"` or `"int"`.
+    is_number = function() self$class %in% c("ParamDbl", "ParamInt"),
+  
+    #' @field is_categ (`logical(1)`)\cr
+    #' `TRUE` if the parameter is of type `"fct"` or `"lgl"`.
+    is_categ = function() self$class %in% c("ParamFct", "ParamLgl"),
+  
+    #' @field has_default (`logical(1)`)\cr
+    #' Is there a default value?
+    has_default = function() !is_nodefault(self$default),
+  
+    #' @field storage_type (`character(1)`)\cr
+    #' Data type when values of this parameter are stored in a data table or sampled.
+    ...
+  ),
+
+  ...
+```
+
+### Methods
+
+Methods need to document all their parameters (same style as for the construction, `@param <name> (<type>)`) and their return value (`@return <return_value>`), e.g., for the `Param`'s `rep` method:
+
+```r
+Param = R6Class("Param",
+  public = list(
+  
+    ...
+    
+    #' @description
+    #' Repeats this parameter n-times (by cloning).
+    #' Each parameter is named "\[id\]_rep_\[k\]" and gets the additional tag "\[id\]_rep".
+    #'
+    #' @param n (`integer(1)`).
+    #' @return [ParamSet].
+    rep = function(n) {
+      ...
+    }
+    
+    ...
+  ),
+
+  ...
+```
+
+### Some Remarks
+
+* Private Fields and Methods cannot be documented with `roxygen2` but it is good practice to follow the same style for internal documentation.
+
+* If you find yourself reusing the same documentation parts a lot (e.g., for the `id`), use `roxygen2` templates that go into the `man-roxygen` directory of the package (make sure to ignore this directory when building the package, i.e., via `.Rbuildignore`). Templates can be directly included in the documentation via `@template <name_of_template>` (see e.g. the templates of the `paradox` package for some reference).
+
+* Make sure hat `@param` and `@field` sections (and of course all other sections, but there it is more obvious) end with a punctuation mark.
+
+* When documenting types, make sure that they are put in between two grave accents (`` ` ``), e.g., ``(`numeric(1)`)``. This does not apply to objects that are part of packages, e.g., `([Param])`, which are instead put in between two square brackets.
+
+* Don't forget to include the following line in the `DESCRIPTION` of the package: `Roxygen: list(markdown = TRUE, r6 = TRUE)`.

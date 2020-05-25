@@ -154,7 +154,7 @@ Param = R6Class("Param",
 
 * If you find yourself reusing the same documentation parts a lot (e.g., for the `id`), use `roxygen2` templates that go into the `man-roxygen` directory of the package (make sure to ignore this directory when building the package, i.e., via `.Rbuildignore`). Templates can be directly included in the documentation via `@template <name_of_template>` (see e.g. the templates of the `paradox` package for some reference).
 
-* Make sure hat `@param` and `@field` sections (and of course all other sections, but there it is more obvious) end with a punctuation mark.
+* Make sure that `@param` and `@field` sections (and of course all other sections, but there it is more obvious) end with a punctuation mark.
 
 * When documenting types, make sure that they are put in between two grave accents (`` ` ``), e.g., ``(`numeric(1)`)``. This does not apply to objects that are part of packages, e.g., `([Param])`, which are instead put in between two square brackets.
 

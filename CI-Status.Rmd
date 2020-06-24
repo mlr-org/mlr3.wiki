@@ -22,13 +22,15 @@ tab = rowwise_table(
     "mlr3measures",     TRUE,       TRUE,
     "mlr3misc",         TRUE,       TRUE,
     "mlr3ordinal",      TRUE,       TRUE,
+    "mlr3oml",          TRUE,       TRUE,
     "mlr3pipelines",    TRUE,       TRUE,
     "mlr3proba",        TRUE,       TRUE,
     "mlr3spatiotempcv", TRUE,       TRUE,
     "mlr3tuning",       TRUE,       TRUE,
     "mlr3verse",        TRUE,       TRUE,
     "mlr3viz",          TRUE,       TRUE,
-    "paradox",          TRUE,       TRUE
+    "paradox",          TRUE,       TRUE,
+    "bbotk",            TRUE,       TRUE
 )
 
 tab[, Package := sprintf("[%1$s](https://github.com/mlr-org/%1$s)", id)]

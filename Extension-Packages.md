@@ -53,6 +53,11 @@ Visualization via [ggplot2](https://cran.r-project.org/package=ggplot2)'s `autop
 
 # In Development
 
+
+## [bbotk](https://github.com/mlr-org/bbotk)
+
+Black-box optimization toolkit.
+
 ## [mlr3cluster](https://github.com/mlr-org/mlr3cluster)
 
 Extensions for cluster analysis.

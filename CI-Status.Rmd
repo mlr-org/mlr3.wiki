@@ -10,32 +10,32 @@ requireNamespace("knitr")
 
 tab = rowwise_table(
     ~id,                ~gh_action, ~tic,
-    "mlr3",             TRUE,       FALSE,
+    "mlr3",             TRUE,       TRUE,
     "mlr3book",         FALSE,      FALSE,
-    "mlr3data",         TRUE,       FALSE,
-    "mlr3db",           TRUE,       FALSE,
+    "mlr3data",         TRUE,       TRUE,
+    "mlr3db",           TRUE,       TRUE,
     "mlr3filters",      TRUE,       TRUE,
     "mlr3hyperband",    TRUE,       TRUE,
     "mlr3fselect",      TRUE,       TRUE,
-    "mlr3learners",     TRUE,       FALSE,
+    "mlr3learners",     TRUE,       TRUE,
     "mlr3mbo",          TRUE,       TRUE,
-    "mlr3measures",     TRUE,       FALSE,
-    "mlr3misc",         TRUE,       FALSE,
+    "mlr3measures",     TRUE,       TRUE,
+    "mlr3misc",         TRUE,       TRUE,
     "mlr3ordinal",      TRUE,       TRUE,
     "mlr3pipelines",    TRUE,       TRUE,
     "mlr3proba",        TRUE,       TRUE,
     "mlr3spatiotempcv", TRUE,       TRUE,
-    "mlr3tuning",       TRUE,       FALSE,
+    "mlr3tuning",       TRUE,       TRUE,
     "mlr3verse",        TRUE,       TRUE,
-    "mlr3viz",          TRUE,       FALSE,
-    "paradox",          TRUE,       FALSE
+    "mlr3viz",          TRUE,       TRUE,
+    "paradox",          TRUE,       TRUE
 )
 
 tab[, Package := sprintf("[%1$s](https://github.com/mlr-org/%1$s)", id)]
 
 tab[, Status := sprintf("[![Travis](https://travis-ci.org/mlr-org/%1$s.svg?branch=master)](https://travis-ci.org/mlr-org/%1$s)", id)]
 tab[gh_action == TRUE & tic == FALSE, Status := sprintf("[![R build status](https://github.com/mlr-org/%1$s/workflows/R-CMD-check/badge.svg)](https://github.com/mlr-org/%1$s/actions)", id)]
-tab[gh_action == TRUE & tic == TRUE, Status := sprintf("[![R build status](https://github.com/mlr-org/%1$s/workflows/R%%20CMD%%20Check%%20via%%20%%7Btic%%7D/badge.svg)](https://github.com/mlr-org/%1$s/actions)", id)]
+tab[gh_action == TRUE & tic == TRUE, Status := sprintf("[![R build status](https://github.com/mlr-org/%1$s/workflows/tic/badge.svg)](https://github.com/mlr-org/%1$s/actions)", id)]
 
 tab[, CRAN := sprintf("[![CRAN](https://www.r-pkg.org/badges/version-ago/%1$s)](https://cran.r-project.org/package=%1$s)", id)]
 

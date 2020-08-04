@@ -12,6 +12,7 @@ tab = rowwise_table(
     ~id,                ~gh_action, ~tic,
     "mlr3",             TRUE,       TRUE,
     "mlr3book",         FALSE,      FALSE,
+    "mlr3cluster",      TRUE,       TRUE,
     "mlr3data",         TRUE,       TRUE,
     "mlr3db",           TRUE,       TRUE,
     "mlr3filters",      TRUE,       TRUE,

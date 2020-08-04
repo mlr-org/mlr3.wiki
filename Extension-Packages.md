@@ -8,6 +8,10 @@ See [this figure](https://raw.githubusercontent.com/mlr-org/mlr3/master/man/figu
 
 # Released 
 
+## [bbotk](https://github.com/mlr-org/bbotk)
+
+Black-box optimization toolkit.
+
 ## [mlr3data](https://github.com/mlr-org/mlr3data)
 
 Additional data sets (and tasks).
@@ -20,6 +24,10 @@ Allow tasks to transparently operate on various data storage systems, including 
 ## [mlr3filters](https://github.com/mlr-org/mlr3filters)
 
 Variable selection filters.
+
+## [mlr3fselect](https://github.com/mlr-org/mlr3fselect)
+
+Variable selection wrappers like sequential forward/backward search, exhaustive search or genetic algorithms.
 
 ## [mlr3learners](https://github.com/mlr-org/mlr3learners)
 
@@ -54,9 +62,6 @@ Visualization via [ggplot2](https://cran.r-project.org/package=ggplot2)'s `autop
 # In Development
 
 
-## [bbotk](https://github.com/mlr-org/bbotk)
-
-Black-box optimization toolkit.
 
 ## [mlr3cluster](https://github.com/mlr-org/mlr3cluster)
 
@@ -69,10 +74,6 @@ Hyperparameter tuning via hyperband.
 ## [mlr3forecasting](https://github.com/mlr-org/mlr3forecasting)
 
 Extensions for time-series forecasting.
-
-## [mlr3fselect](https://github.com/mlr-org/mlr3fselect)
-
-Variable selection wrappers like sequential forward/backward search, exhaustive search or genetic algorithms.
 
 ## [mlr3keras](https://github.com/mlr-org/mlr3keras)
 
@@ -88,7 +89,7 @@ Extensions for ordinal regression.
 
 ## [mlr3oml](https://github.com/mlr-org/mlr3oml)
 
-Integration with [OpenML](https://openml.org).
+Connector to [OpenML](https://openml.org).
 
 ## [mlr3spatiotempcv](https://github.com/mlr-org/mlr3spatiotempcv)
 
@@ -106,7 +107,6 @@ Extension to source and manage additional learners from the [mlr3learners organi
 ## [mlr3fda](https://github.com/mlr-org/mlr3fda)
 
 Extensions for functional data analysis.
-
 
 ## [mlr3multilabel](https://github.com/mlr-org/mlr3multilabel)
 

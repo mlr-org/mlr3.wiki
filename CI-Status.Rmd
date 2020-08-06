@@ -16,6 +16,7 @@ tab = rowwise_table(
     "mlr3data",         TRUE,       TRUE,
     "mlr3db",           TRUE,       TRUE,
     "mlr3filters",      TRUE,       TRUE,
+    "mlr3gallery",      TRUE,       TRUE,
     "mlr3hyperband",    TRUE,       TRUE,
     "mlr3fselect",      TRUE,       TRUE,
     "mlr3learners",     TRUE,       TRUE,
@@ -44,7 +45,7 @@ tab[, CRAN := sprintf("[![CRAN](https://www.r-pkg.org/badges/version-ago/%1$s)](
 
 tab[, Checks := sprintf("[![CRAN Checks](https://cranchecks.info/badges/summary/%1$s)](https://cran.r-project.org/web/checks/check_results_%1$s.html)", id)]
 
-i = grepl("[mlr3book]", tab$Package, fixed = TRUE)
+i = grepl("\\[mlr3(book|gallery)\\]", tab$Package)
 tab[i, c("CRAN", "Checks") := list("", "")]
 tab = remove_named(tab[order(id)], c("id", "gh_action", "tic"))
 knitr::kable(tab, format = "markdown")

@@ -61,7 +61,9 @@ Visualization via [ggplot2](https://cran.r-project.org/package=ggplot2)'s `autop
 
 # In Development
 
+## [mlr3batchmark](https://github.com/mlr-org/mlr3batchmark)
 
+Connector between `mlr3` and [batchtools](https://github.com/mllg/batchtools)
 
 ## [mlr3cluster](https://github.com/mlr-org/mlr3cluster)
 
@@ -95,9 +97,6 @@ Connector to [OpenML](https://openml.org).
 
 Extensions for resampling spatio-temporal tasks.
 
-## [mlr3batchmark](https://github.com/mlr-org/mlr3batchmark)
-
-Connector between `mlr3` and [batchtools](https://github.com/mllg/batchtools)
 
 
 # Planned

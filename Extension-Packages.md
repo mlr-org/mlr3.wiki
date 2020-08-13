@@ -95,7 +95,7 @@ Connector to [OpenML](https://openml.org).
 
 Extensions for resampling spatio-temporal tasks.
 
-## [mlr3batchtools](https://github.com/mlr-org/mlr3batchtools)
+## [mlr3batchmark](https://github.com/mlr-org/mlr3batchmark)
 
 Connector between `mlr3` and [batchtools](https://github.com/mllg/batchtools)
 

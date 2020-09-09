@@ -10,29 +10,32 @@ requireNamespace("knitr")
 
 tab = rowwise_table(
     ~id,                ~gh_action, ~tic,
+    "bbotk",            TRUE,       TRUE,
     "mlr3",             TRUE,       TRUE,
+    "mlr3batchmark",    TRUE,       TRUE,
     "mlr3book",         FALSE,      FALSE,
     "mlr3cluster",      TRUE,       TRUE,
     "mlr3data",         TRUE,       TRUE,
     "mlr3db",           TRUE,       TRUE,
     "mlr3filters",      TRUE,       TRUE,
+    "mlr3fselect",      TRUE,       TRUE,
     "mlr3gallery",      TRUE,       TRUE,
     "mlr3hyperband",    TRUE,       TRUE,
-    "mlr3fselect",      TRUE,       TRUE,
+    "mlr3keras",        TRUE,       TRUE,
     "mlr3learners",     TRUE,       TRUE,
     "mlr3mbo",          TRUE,       TRUE,
     "mlr3measures",     TRUE,       TRUE,
     "mlr3misc",         TRUE,       TRUE,
-    "mlr3ordinal",      TRUE,       TRUE,
     "mlr3oml",          TRUE,       TRUE,
+    "mlr3ordinal",      TRUE,       TRUE,
     "mlr3pipelines",    TRUE,       TRUE,
     "mlr3proba",        TRUE,       TRUE,
+    "mlr3raster",       TRUE,       TRUE,
     "mlr3spatiotempcv", TRUE,       TRUE,
     "mlr3tuning",       TRUE,       TRUE,
     "mlr3verse",        TRUE,       TRUE,
     "mlr3viz",          TRUE,       TRUE,
-    "paradox",          TRUE,       TRUE,
-    "bbotk",            TRUE,       TRUE
+    "paradox",          TRUE,       TRUE
 )
 
 tab[, Package := sprintf("[%1$s](https://github.com/mlr-org/%1$s)", id)]

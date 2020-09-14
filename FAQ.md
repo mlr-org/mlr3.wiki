@@ -9,3 +9,11 @@ Fortunately, it is possible to disable lazy-loading by setting the chunk option 
 ```r
 knitr::opts_chunk$set(cache = TRUE, cache.lazy = FALSE)
 ```
+
+## How to keep all mlr3 packages up-to-date?
+
+Either run R's `update.packages()` to update all installed packages, or run
+```r
+devtools::update_packages("mlr3verse", dependencies = TRUE)
+```
+to update only the packages which `mlr3verse` imports (c.f. [CRAN page](https://cran.r-project.org/package=mlr3verse)).

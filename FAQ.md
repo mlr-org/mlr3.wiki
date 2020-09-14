@@ -16,4 +16,4 @@ Either run R's `update.packages()` to update all installed packages, or run
 ```r
 devtools::update_packages("mlr3verse", dependencies = TRUE)
 ```
-to update only the packages which `mlr3verse` imports (c.f. [CRAN page](https://cran.r-project.org/package=mlr3verse)).
+to update only packages from the [`mlr3verse`](https://cran.r-project.org/package=mlr3verse). Note that this also updates recursive dependencies not listed as direct import.

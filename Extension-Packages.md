@@ -29,6 +29,10 @@ Variable selection filters.
 
 Variable selection wrappers like sequential forward/backward search, exhaustive search or genetic algorithms.
 
+## [mlr3hyperband](https://github.com/mlr-org/mlr3hyperband)
+
+Hyperparameter tuning via hyperband.
+
 ## [mlr3learners](https://github.com/mlr-org/mlr3learners)
 
 Additional learners for regression and classification.
@@ -37,6 +41,10 @@ Additional learners for regression and classification.
 
 Many classification and regression performance measures, implemented as simple functions.
 Package comes with very few dependencies so it can easily be used in third-party packages.
+
+## [mlr3oml](https://github.com/mlr-org/mlr3oml)
+
+Connector to [OpenML](https://openml.org).
 
 ## [mlr3pipelines](https://github.com/mlr-org/mlr3pipelines)
 
@@ -69,10 +77,6 @@ Connector between `mlr3` and [batchtools](https://github.com/mllg/batchtools)
 
 Extensions for cluster analysis.
 
-## [mlr3hyperband](https://github.com/mlr-org/mlr3hyperband)
-
-Hyperparameter tuning via hyperband.
-
 ## [mlr3forecasting](https://github.com/mlr-org/mlr3forecasting)
 
 Extensions for time-series forecasting.
@@ -89,9 +93,6 @@ Hyperparameter tuning via model-based optimization (a.k.a. Bayesian optimization
 
 Extensions for ordinal regression.
 
-## [mlr3oml](https://github.com/mlr-org/mlr3oml)
-
-Connector to [OpenML](https://openml.org).
 
 ## [mlr3spatiotempcv](https://github.com/mlr-org/mlr3spatiotempcv)
 

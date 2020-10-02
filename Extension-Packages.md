@@ -12,6 +12,10 @@ See [this figure](https://raw.githubusercontent.com/mlr-org/mlr3/master/man/figu
 
 Black-box optimization toolkit.
 
+## [mlr3cluster](https://github.com/mlr-org/mlr3cluster)
+
+Extensions for cluster analysis.
+
 ## [mlr3data](https://github.com/mlr-org/mlr3data)
 
 Additional data sets (and tasks).
@@ -72,10 +76,6 @@ Visualization via [ggplot2](https://cran.r-project.org/package=ggplot2)'s `autop
 ## [mlr3batchmark](https://github.com/mlr-org/mlr3batchmark)
 
 Connector between `mlr3` and [batchtools](https://github.com/mllg/batchtools)
-
-## [mlr3cluster](https://github.com/mlr-org/mlr3cluster)
-
-Extensions for cluster analysis.
 
 ## [mlr3forecasting](https://github.com/mlr-org/mlr3forecasting)
 

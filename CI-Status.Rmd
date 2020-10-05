@@ -30,7 +30,6 @@ tab = rowwise_table(
     "mlr3ordinal",      TRUE,       TRUE,
     "mlr3pipelines",    TRUE,       TRUE,
     "mlr3proba",        TRUE,       TRUE,
-    "mlr3raster",       TRUE,       TRUE,
     "mlr3spatiotempcv", TRUE,       TRUE,
     "mlr3tuning",       TRUE,       TRUE,
     "mlr3verse",        TRUE,       TRUE,

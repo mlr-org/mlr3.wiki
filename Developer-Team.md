@@ -62,6 +62,13 @@ I am working on mlr3fswrap and mlr3spatiotemporal.
 
 ***
 
+| Lennart Schneider | ![](https://imgur.com/a/UBAp4ww) | Contributor
+| ---  | ---  | --- |
+
+Master's Student at LMU Munich, mostly contributing to mlr3pipelines but also maintaining some extra learners.
+
+***
+
 # Adding yourself to the list
 
 Feel free to add yourself to the list if you did some contributions to the mlr package framework.

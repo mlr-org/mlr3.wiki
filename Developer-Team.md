@@ -45,23 +45,6 @@ I am responsible for the mlr3book, mlr3spatiotemporal and mlr3filters.
 
 ***
 
-| Janek Thomas | ![](https://i.imgur.com/JOQIvkz.jpg) | Contributor
-| ---  | ---  | --- |
-
-PhD Student at LMU Munich and member of the computational statistics working group. 
-I'm interested in variable selection and hyperparameter tuning, especially for gradient boosting. 
-I work on variable importance, tuning and preprocessing wrappers.
-
-***
-
-| Giuseppe Casalicchio | ![](https://i.imgur.com/I206nOD.jpg) | Contributor
-| ---  | ---  | --- |
-
-I am a PhD student at the LMU Munich and member of the computational statistics working group. 
-I added support for several stacking algorithms.
-
-***
-
 | Florian Pfisterer | ![](https://i.imgur.com/zvZoQPp.jpg) | Contributor
 | ---  | ---  | --- |
 
@@ -69,32 +52,6 @@ Master's Student at LMU Munich, implemented some visualizations on BenchmarkResu
 
 ***
 
-| Stefan Coors | ![](https://i.imgur.com/Y5ybdwc.jpg) | Contributor
-| ---  | ---  | --- |
-
-***
-
-| Quay Au | ![](https://i.imgur.com/Dtzx9oH.jpg) | Contributor
-| ---  | ---  | --- |
-
-I am a PhD student at LMU Munich and member of the computational statistics working group. I implemented several multilabel algorithms.
-
-***
-
-| Philipp Probst | ![](https://i.imgur.com/KyYcdzC.jpg) | Contributor
-| ---  | ---  | --- |
-
-PhD Student at IBE, LMU Munich. Implemented (parts of) the multilabel classification in mlr. 
-Currently doing benchmarks on OpenML datasets with mlr, comparing different learners and getting informations and good defaults for hyperparameters of implemented learners.
-
-***
-
-| Daniel Schalk | ![](https://i.imgur.com/tT9ezyp.jpg) | Contributor
-| ---  | ---  | --- |
-
-Data Science PhD student at LMU Munich. I have started working on mlr in 2018. 
-
-***
 
 | Marc Becker | ![](https://i.imgur.com/J8stpry.jpg) | Contributor
 | ---  | ---  | --- |
@@ -103,27 +60,6 @@ Geoinformatics student at Friedrich-Schiller University Jena.
 I am working on mlr3fswrap and mlr3spatiotemporal.
 
 ***
-
-| Philipp Kopper | ![](https://i.imgur.com/G5yiUNq.jpg) | Contributor
-| ---  | ---  | --- |
-
-I am a Graduate Student in statistics supporting the mlr3 core team in the relaunch. I started contributing in 2019. I am contributing to and maintaining mlr3viz.
-
-***
-
-To keep this page tidy, we only list past contributors in a bulleted list.
-
-- Julia Schiffner (@schiffner)
-- Erich Studerus (@studerus)
-- Zachary Jones (@zmjones)
-- Pascal Kerschke (@kerschke)
-- Jakob Bossek (@jakobbossek)
-- Florian Fendt (@florianfendt)
-- Maria Erdmann (@MariaErdmann)
-- Mason Gallo (@MasonGallo)
-- Marvin Wright (@mnwright)
-- Steve Bronder (@SteveBronder)
-
 
 # Adding yourself to the list
 

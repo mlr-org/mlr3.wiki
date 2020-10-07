@@ -2,7 +2,8 @@
 | ---  | ---  | --- |
 
 
-I am professor of computational statistics at the LMU Munich. I created mlr a long time ago at the beginning of my PhD. I have worked on many different parts of mlr, mainly the internal OO system, the wrappers and tuning - although quite a few people helped to refactor the package a lot and to turn it into something much better. I have probably contributed next to nothing to the great tutorial.
+I am a professor of Statistical Learning and Data Science at the LMU Munich. I created mlr a long time ago at the beginning of my PhD. Nowadays, I mainly spent most of my time in project supervision, code reviews and helping to design new parts of the framework.
+I was part of the design process of nearly all parts of the new mlr3, but nearly all code has been written by the other developers.
 
 ***
 

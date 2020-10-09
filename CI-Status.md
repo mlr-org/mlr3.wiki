@@ -32,4 +32,4 @@
 |[mlr3viz](https://github.com/mlr-org/mlr3viz)                   |[![R build status](https://github.com/mlr-org/mlr3viz/workflows/tic/badge.svg)](https://github.com/mlr-org/mlr3viz/actions)                   |[![CRAN](https://www.r-pkg.org/badges/version-ago/mlr3viz)](https://cran.r-project.org/package=mlr3viz)                   |[![CRAN Checks](https://cranchecks.info/badges/summary/mlr3viz)](https://cran.r-project.org/web/checks/check_results_mlr3viz.html)                   |
 |[paradox](https://github.com/mlr-org/paradox)                   |[![R build status](https://github.com/mlr-org/paradox/workflows/tic/badge.svg)](https://github.com/mlr-org/paradox/actions)                   |[![CRAN](https://www.r-pkg.org/badges/version-ago/paradox)](https://cran.r-project.org/package=paradox)                   |[![CRAN Checks](https://cranchecks.info/badges/summary/paradox)](https://cran.r-project.org/web/checks/check_results_paradox.html)                   |
 
-Note: CI jobs on [Travis](https://travis-ci.org/) run daily via a CRON job.
+Note: CI jobs run at least daily on GitHub Actions.

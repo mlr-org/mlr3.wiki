@@ -49,8 +49,9 @@ I am responsible for the mlr3book, mlr3spatiotemporal and mlr3filters.
 | Florian Pfisterer | ![](https://i.imgur.com/zvZoQPp.jpg) | Contributor
 | ---  | ---  | --- |
 
-Master's Student at LMU Munich, implemented some visualizations on BenchmarkResults and hopefully some more in the future.
-
+PhD Student at LMU Munich.
+I am interested in projects on the intersection of Meta-Learning, AutoML and Algorithmic Fairness. 
+Mainly working on mlr3pipelines and mlr3keras.
 ***
 
 

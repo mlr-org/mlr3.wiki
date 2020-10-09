@@ -71,6 +71,13 @@ Master's Student at LMU Munich, mostly contributing to mlr3pipelines but also ma
 
 ***
 
+| Raphael Sonabend | ![](https://raw.githubusercontent.com/RaphaelS1/RaphaelS1/master/gh_img.jpeg) | Contributor
+| ---  | ---  | --- |
+
+PhD Student at UCL. I am the main developer of [mlr3proba](https://github.com/mlr-org/mlr3proba) and also maintain [mlr3extralearners](https://github.com/mlr-org/mlr3extralearners).
+
+***
+
 # Adding yourself to the list
 
 Feel free to add yourself to the list if you did some contributions to the mlr package framework.

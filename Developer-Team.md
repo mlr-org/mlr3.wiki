@@ -3,7 +3,7 @@
 
 
 I am a professor of Statistical Learning and Data Science at the LMU Munich. I created mlr a long time ago at the beginning of my PhD. Nowadays, I mainly spent most of my time in project supervision, code reviews and helping to design new parts of the framework.
-I was part of the design process of nearly all parts of the new mlr3, but nearly all code has been written by the other developers.
+I was part of the design process of nearly all parts of the new mlr3, but nearly all code has been written by the other developers. 
 
 ***
 
@@ -40,9 +40,8 @@ PhD Scientist in the Computational Statistics working group at the Inst. for Sta
 | Patrick Schratz | ![](https://i.imgur.com/XEnFJH3.jpg) | Core
 | ---  | ---  | --- |
 
-PhD Student at Friedrich-Schiller-University Jena. 
-Environmental modeling with a focus on spatial data handling. 
-I am responsible for the mlr3book, mlr3spatiotemporal and mlr3filters.
+R consultant in Zurich, Switzerland.
+PhD Candidate in Environmental modeling.
 
 ***
 
@@ -52,6 +51,8 @@ I am responsible for the mlr3book, mlr3spatiotemporal and mlr3filters.
 PhD Student at LMU Munich.
 I am interested in projects on the intersection of Meta-Learning, AutoML and Algorithmic Fairness. 
 Mainly working on mlr3pipelines and mlr3keras.
+mlr-core member.
+
 ***
 
 

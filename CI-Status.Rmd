@@ -9,48 +9,42 @@ library(mlr3misc)
 requireNamespace("knitr")
 
 tab = rowwise_table(
-    ~id,                ~gh_action, ~tic,
-    "bbotk",            TRUE,       TRUE,
-    "mlr3",             TRUE,       TRUE,
-    "mlr3batchmark",    TRUE,       TRUE,
-    "mlr3book",         FALSE,      FALSE,
-    "mlr3cluster",      TRUE,       TRUE,
-    "mlr3data",         TRUE,       TRUE,
-    "mlr3db",           TRUE,       TRUE,
-    "mlr3filters",      TRUE,       TRUE,
-    "mlr3fselect",      TRUE,       TRUE,
-    "mlr3gallery",      TRUE,       TRUE,
-    "mlr3hyperband",    TRUE,       TRUE,
-    "mlr3keras",        TRUE,       TRUE,
-    "mlr3learners",     TRUE,       TRUE,
-    "mlr3mbo",          TRUE,       TRUE,
-    "mlr3measures",     TRUE,       TRUE,
-    "mlr3misc",         TRUE,       TRUE,
-    "mlr3oml",          TRUE,       TRUE,
-    "mlr3ordinal",      TRUE,       TRUE,
-    "mlr3pipelines",    TRUE,       TRUE,
-    "mlr3proba",        TRUE,       TRUE,
-    "mlr3spatiotempcv", TRUE,       TRUE,
-    "mlr3tuning",       TRUE,       TRUE,
-    "mlr3verse",        TRUE,       TRUE,
-    "mlr3viz",          TRUE,       TRUE,
-    "paradox",          TRUE,       TRUE
+    ~id,                ~gh_action,
+    "bbotk",            "tic",      
+    "mlr3",             "tic",      
+    "mlr3batchmark",    "tic",      
+    "mlr3book",         "mlr3book",      
+    "mlr3cluster",      "tic",      
+    "mlr3data",         "tic",      
+    "mlr3db",           "tic",      
+    "mlr3filters",      "tic",      
+    "mlr3fselect",      "tic",      
+    "mlr3gallery",      "tic",      
+    "mlr3hyperband",    "tic",      
+    "mlr3keras",        "tic",      
+    "mlr3learners",     "tic",      
+    "mlr3mbo",          "tic",      
+    "mlr3measures",     "tic",      
+    "mlr3misc",         "tic",      
+    "mlr3oml",          "tic",      
+    "mlr3ordinal",      "tic",      
+    "mlr3pipelines",    "tic",      
+    "mlr3proba",        "tic",      
+    "mlr3spatiotempcv", "tic",      
+    "mlr3tuning",       "tic",      
+    "mlr3verse",        "tic",      
+    "mlr3viz",          "tic",      
+    "paradox",          "tic"      
 )
 
 tab[, Package := sprintf("[%1$s](https://github.com/mlr-org/%1$s)", id)]
-
-tab[, Status := sprintf("[![Travis](https://travis-ci.org/mlr-org/%1$s.svg?branch=master)](https://travis-ci.org/mlr-org/%1$s)", id)]
-tab[gh_action == TRUE & tic == FALSE, Status := sprintf("[![R build status](https://github.com/mlr-org/%1$s/workflows/R-CMD-check/badge.svg)](https://github.com/mlr-org/%1$s/actions)", id)]
-tab[gh_action == TRUE & tic == TRUE, Status := sprintf("[![R build status](https://github.com/mlr-org/%1$s/workflows/tic/badge.svg)](https://github.com/mlr-org/%1$s/actions)", id)]
-
+tab[, Status := sprintf("[![R build status](https://github.com/mlr-org/%1$s/workflows/%2$s/badge.svg)](https://github.com/mlr-org/%1$s/actions)", id, gh_action)]
 tab[, CRAN := sprintf("[![CRAN](https://www.r-pkg.org/badges/version-ago/%1$s)](https://cran.r-project.org/package=%1$s)", id)]
 
 tab[, Checks := sprintf("[![CRAN Checks](https://cranchecks.info/badges/summary/%1$s)](https://cran.r-project.org/web/checks/check_results_%1$s.html)", id)]
 
 i = grepl("\\[mlr3(book|gallery)\\]", tab$Package)
 tab[i, c("CRAN", "Checks") := list("", "")]
-tab = remove_named(tab[order(id)], c("id", "gh_action", "tic"))
+tab = remove_named(tab[order(id)], c("id", "gh_action"))
 knitr::kable(tab, format = "markdown")
 ```
-
-Note: CI jobs on [Travis](https://travis-ci.org/) run daily via a CRON job.

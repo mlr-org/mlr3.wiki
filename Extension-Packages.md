@@ -4,7 +4,7 @@ This page collects packages or projects which extend [`mlr3`](https://github.com
 # Overview
 
 See [this figure](https://raw.githubusercontent.com/mlr-org/mlr3/master/man/figures/mlr3verse.svg?sanitize=true) for an encompassing overview.
-The current state on GitHub and on CRAN is summarized on [CI-Status](../CI-Status) wiki page.
+The current state on GitHub and on CRAN is summarized on the [CI-Status](../CI-Status) wiki page.
 
 
 # Released 

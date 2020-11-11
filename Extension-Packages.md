@@ -59,6 +59,10 @@ Pipelines and [DAGs](https://en.wikipedia.org/wiki/Directed_acyclic_graph) for p
 
 Extensions for supervised probabilistic learning (this includes survival analysis).
 
+## [mlr3spatiotempcv](https://github.com/mlr-org/mlr3spatiotempcv)
+
+Extensions for resampling spatio-temporal tasks.
+
 ## [mlr3tuning](https://github.com/mlr-org/mlr3tuning)
 
 Hyperparameter tuning via random search, grid search, ...
@@ -93,13 +97,6 @@ Hyperparameter tuning via model-based optimization (a.k.a. Bayesian optimization
 ## [mlr3ordinal](https://github.com/mlr-org/mlr3ordinal)
 
 Extensions for ordinal regression.
-
-
-## [mlr3spatiotempcv](https://github.com/mlr-org/mlr3spatiotempcv)
-
-Extensions for resampling spatio-temporal tasks.
-
-
 
 # Planned
 

@@ -13,6 +13,7 @@ tab = rowwise_table(
     "bbotk",            "tic",      
     "mlr3",             "tic",      
     "mlr3batchmark",    "tic",      
+    "mlr3benchmark",    "tic",      
     "mlr3book",         "mlr3book",      
     "mlr3cluster",      "tic",      
     "mlr3data",         "tic",      

@@ -13,6 +13,10 @@ The current state on GitHub and on CRAN is summarized on the [CI-Status](../CI-S
 
 Black-box optimization toolkit.
 
+## [mlr3benchmark](https://github.com/mlr-org/mlr3benchmark)
+
+Post-hoc analysis (tests, plots) for benchmarks, i.e. comparison of the results of multiple learners on multiple tasks.
+
 ## [mlr3cluster](https://github.com/mlr-org/mlr3cluster)
 
 Extensions for cluster analysis.

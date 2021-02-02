@@ -86,6 +86,11 @@ Visualization via [ggplot2](https://cran.r-project.org/package=ggplot2)'s `autop
 
 Connector between `mlr3` and [batchtools](https://github.com/mllg/batchtools)
 
+
+## [mlr3extralearners](https://github.com/mlr-org/mlr3extralearners)
+
+Extension to source and manage additional learners from the [mlr3learners organization](https://github.com/mlr3learners) on GitHub.
+
 ## [mlr3forecasting](https://github.com/mlr-org/mlr3forecasting)
 
 Extensions for time-series forecasting.
@@ -106,9 +111,6 @@ Extensions for ordinal regression.
 
 Open an issue in the respective project if you are interested in starting or supporting the development.
 
-## [mlr3extralearners](https://github.com/mlr-org/mlr3extralearners)
-
-Extension to source and manage additional learners from the [mlr3learners organization](https://github.com/mlr3learners) on GitHub.
 
 ## [mlr3fda](https://github.com/mlr-org/mlr3fda)
 

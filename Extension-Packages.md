@@ -110,6 +110,10 @@ Hyperparameter tuning via model-based optimization (a.k.a. Bayesian optimization
 
 Extensions for ordinal regression.
 
+## [miesmuschel](https://github.com/mlr-org/miesmuschel)
+
+Mixed Integer Evolutionary Strategies optimization.
+
 # Planned
 
 Open an issue in the respective project if you are interested in starting or supporting the development.

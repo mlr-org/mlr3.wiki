@@ -79,6 +79,9 @@ Meta-package for installing and loading released core packages.
 
 Visualization via [ggplot2](https://cran.r-project.org/package=ggplot2)'s `autoplot()` function.
 
+## [mlrintermbo](https://github.com/mb706/mlrintermbo)
+
+Connects the `[mlrMBO](https://github.com/mlr-org/mlrMBO)` package for Bayesian optimization with `mlr3` and makes it available for efficient tuning of machine learning algorithms.
 
 # In Development
 

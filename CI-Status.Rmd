@@ -33,6 +33,7 @@ tab = rowwise_table(
     "mlr3proba",        "tic",      
     "mlr3spatiotempcv", "tic",      
     "mlr3tuning",       "tic",      
+    "mlr3tuningspaces", "tic",      
     "mlr3verse",        "tic",      
     "mlr3viz",          "tic",      
     "paradox",          "tic"      

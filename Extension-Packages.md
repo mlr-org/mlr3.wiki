@@ -114,6 +114,14 @@ Extensions for ordinal regression.
 
 Mixed Integer Evolutionary Strategies optimization.
 
+## [mlr3tuningspaces](https://github.com/mlr-org/mlr3tuningspaces)
+
+Default search spaces for tuning for many mlr3 learners.
+
+## [mlr3fairness](https://github.com/mlr-org/mlr3fairness)
+
+Extension for fairness in machine learning. Google Summer of Code project.
+
 # Planned
 
 Open an issue in the respective project if you are interested in starting or supporting the development.

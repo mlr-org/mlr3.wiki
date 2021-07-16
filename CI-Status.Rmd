@@ -31,6 +31,7 @@ tab = rowwise_table(
     "mlr3ordinal",      "tic",      
     "mlr3pipelines",    "tic",      
     "mlr3proba",        "tic",      
+    "mlr3spatal",       "tic",      
     "mlr3spatiotempcv", "tic",      
     "mlr3tuning",       "tic",      
     "mlr3tuningspaces", "tic",      

@@ -122,6 +122,10 @@ Default search spaces for tuning for many mlr3 learners.
 
 Extension for fairness in machine learning. Google Summer of Code project.
 
+## [mlr3spatial](https://github.com/mlr-org/mlr3spatial)
+
+Extension for spatial data analysis.
+
 # Planned
 
 Open an issue in the respective project if you are interested in starting or supporting the development.

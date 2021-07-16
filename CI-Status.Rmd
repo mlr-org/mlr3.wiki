@@ -18,6 +18,7 @@ tab = rowwise_table(
     "mlr3cluster",      "tic",      
     "mlr3data",         "tic",      
     "mlr3db",           "tic",      
+    "mlr3fairness",     "tic",      
     "mlr3filters",      "tic",      
     "mlr3fselect",      "tic",      
     "mlr3gallery",      "tic",      

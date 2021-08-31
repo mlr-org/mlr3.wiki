@@ -67,7 +67,8 @@ I am working on mlr3fswrap and mlr3spatiotemporal.
 | Lennart Schneider | ![](https://i.imgur.com/W6a3t3l.png) | Contributor
 | ---  | ---  | --- |
 
-Master's Student at LMU Munich, mostly contributing to mlr3pipelines but also maintaining some extra learners.
+PhD Student at LMU Munich.
+Mostly contributed to mlr3pipelines. Started to finalize mlr3mbo.
 
 ***
 

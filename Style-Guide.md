@@ -4,30 +4,39 @@ We have our own "mlr-style" which can be automatically applied to code via the [
 
 Follow these steps to format your code:
 
-1. Install {styler} (`remotes::install_github("pat-s/styler@mlr-style")`)
+1. Install {styler} (`remotes::install_github("mlr-org/styler.mlr")`)
 2. Apply the style either
 
-	2.1 to the whole package: `styler::style_pkg(style = styler::mlr_style)`
+	2.1 to the whole package: `styler.mlr::style_pkg()`
 
-    2.2 to a specific file: `styler::style_file(<file>, style = styler::mlr_style)`
+    2.2 to a specific file: `styler.mlr::style_file(<file>)`
 
     2.3 use the RStudio addin to style the "active file"
 
 When using 2.3, make sure you've set the following option in `.Rprofile`:
 
 ```r
-options(styler.addins_style_transformer = "mlr_style()")
+options(styler.addins_style_transformer = "styler.mlr::mlr_style()")
 ```
 
 You can make this more dynamic with the following
 
 ```r
 if (grepl("mlr", getwd()) || grepl("paradox", getwd())) {
-  options(styler.addins_style_transformer = "mlr_style()")
+  options(styler.addins_style_transformer = "styler.mlr::mlr_style()")
 }
 ```
 
 This setting uses the default `tidyverse_style` for all projects expect the ones that inherit "mlr" in the name.
+
+### Automatic styling for every commit
+
+Styling can be automated via [`pre-commit`](https://pre-commit.com/) which is a library that triggers useful pre-commit hooks.
+To use `pre-commit`, do the following:
+1. Install the package via `install.packages("precommit")`
+2. `precommit::use_precommit()`
+3. Adjust the created `pre-commit-config.yml` file to your needs. Especially changing the setting which does the styling is important - otherwise you'll style with the tidyverse style. You can also c/p one our existing configs, see [here](https://github.com/mlr-org/mlr3spatiotempcv/blob/main/.pre-commit-config.yaml) for an example.
+4. Every one in a while you should update the hooks. To do so, call `precommit::autoupdate()`.
 
 ## Theoretical style guide
 

@@ -53,3 +53,7 @@ For Developers
 <h3 align="left">
   <a href="https://github.com/mlr-org/mlr3/wiki/Cloning-of-all-git-repos">Cloning of all git repos</a>
 </h3>
+
+<h3 align="left">
+  <a href="https://github.com/mlr-org/mlr3/wiki/Collecting-quarterly-package-updates">Collecting quartely mlr3 updates</a>
+</h3>

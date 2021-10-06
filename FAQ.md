@@ -1,5 +1,3 @@
-# FAQ
-
 **Caching of `knitr`/`rmarkdown` chunks does not work with `mlr3`**
 
 <details>

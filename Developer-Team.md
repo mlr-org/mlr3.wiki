@@ -1,3 +1,6 @@
+![mlr3 team photo](https://pbs.twimg.com/media/FAxflUCWEAsEufE?format=jpg&name=small)
+
+
 | Bernd Bischl | ![](https://i.imgur.com/6eIXyK6.jpg) | Core
 | ---  | ---  | --- |
 

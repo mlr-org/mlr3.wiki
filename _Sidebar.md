@@ -1,58 +1,19 @@
-<h3 align="left">
-  General
-</h3>
+#### General
 
-<h4 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/Developer-Team">Developer Team</a>
-</h4>
+1. [Developer Team](https://github.com/mlr-org/mlr3/wiki/Developer-Team)
+1. [Extension Packages](https://github.com/mlr-org/mlr3/wiki/Extension-Packages)
+1. [FAQ](https://github.com/mlr-org/mlr3/wiki/FAQ)
 
-<h4 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/FAQ">FAQ</a>
-</h4>
+#### For Developers
 
-<h4 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/Extension-Packages">Extension Packages</a>
-</h4>
-
-
-
-<h4 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/CI-Status">CI Status</a>
-</h4>
-
-<h3 align="left">
-For Developers
-</h3>
-
-<h4 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/Roxygen-Guide">Roxygen Guide</a>
-</h4>
-
-<h4 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/Roxygen-R6-Guide">Roxygen R6 Guide</a>
-</h4>
-
-<h4 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/Editor-Setup">Editor Setup</a>
-</h4>
-
-<h4 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/Style-Guide">Style Guide</a>
-</h4>
-
-<h4 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/PR-Guidelines">Pull Request Guide</a>
-</h4>
-
-<h4 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/CI-Guide">CI Setup Guide</a>
-</h4>
-
-<h4 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/Integrating-Ecosystem">Integrate extension packages</a>
-</h4>
-
-<h4 align="left">
-  <a href="https://github.com/mlr-org/mlr3/wiki/Cloning-of-all-git-repos">Cloning of all git repos</a>
-</h4>
+1. [CI Status](https://github.com/mlr-org/mlr3/wiki/CI-Status)
+1. [CI Setup Guide](https://github.com/mlr-org/mlr3/wiki/CI-Guide)
+1. [Roxygen Guide](https://github.com/mlr-org/mlr3/wiki/Roxygen-Guide)
+1. [Roxygen R6 Guide](https://github.com/mlr-org/mlr3/wiki/Roxygen-R6-Guide)
+1. [Editor Setup](https://github.com/mlr-org/mlr3/wiki/Editor-Setu)
+1. [Style Guide](https://github.com/mlr-org/mlr3/wiki/Style-Guide)
+1. [PR Guidelines](https://github.com/mlr-org/mlr3/wiki/PR-Guidelines)
+1. [Integrating extension packages](https://github.com/mlr-org/mlr3/wiki/Integrating-Ecosystem)
+1. [Cloning of all git repos](https://github.com/mlr-org/mlr3/wiki/Cloning-of-all-git-repos)
+1. [Collecting quarterly package updates](https://github.com/mlr-org/mlr3/wiki/Collecting-quarterly-package-updates)
 

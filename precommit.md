@@ -38,7 +38,7 @@ Next, the `roxygen` hook needs to be changed as it is repo specific.
 To do so, run `precommit::snippet_generate("additional-deps-roxygenize")` from the package root and c/p the output into the YAML file, replacing the existing content of the `roxygenize` hook.
 
 - If you want to use the hooks locally, run `precommit::use_precommit()`.
-- If you want to only use them during CI, see section [https://github.com/mlr-org/mlr3/wiki/precommit#ci-configuration](CI configuration) from above.
+- If you want to only use them during CI, see section [CI configuration](#ci-configuration) from above.
 
 **Note:**
 If your package depends on local system libraries, `precommit-ci` will fail for the `roxygenize` hook as it cannot installs those deps.

@@ -15,8 +15,9 @@ The following explains how to use these hooks locally and how to activate them f
 To use the `precommit` hooks defined in a repo's YAML file locally
 
 1. Install the R package `precommit`
-2. Run `precommit::use_precommit()` to activate the repo to use the hooks
-3. Continue committing as usual
+1. Install the `precommit` system library - [instructions](https://lorenzwalthert.github.io/precommit/#installation)
+1. Run `precommit::use_precommit()` to activate the repo to use the hooks
+1. Continue committing as usual
 
 You will notice that before each commit, specific hooks will run and eventually modify files (e.g. when files are not styled according to the [mlr styler style]().).
 If this happens, you can review the changes in the git index and stage the changed files again.
@@ -49,3 +50,7 @@ To do so, add the following to the `precommit` YAML file:
 ci:
     skip: [roxygenize]
 ```
+
+## Troubleshooting
+
+In case a local hook fails and prevents you from committing but you have no time and/or motivation to fix it, you can skip a specific hook for this current commit via `SKIP=<hook-id> git commit [..]`.

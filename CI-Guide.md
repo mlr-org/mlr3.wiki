@@ -1,97 +1,54 @@
-We use the R package [tic](https://github.com/travis-ci/travis-build/pull/1265) to specify actions that should be executed on Travis CI.
+We use the R package [tic](https://github.com/travis-ci/travis-build/pull/1265) to specify actions that should be executed on GitHub Actions.
 
 ## tic
 
-Why add another layer on top of Travis?
+Why add another layer on top of GitHub Actions?
 
 - `tic` is ci-agnostic, meaning that the same script will also be valid on other CI systems (e.g. Appveyor for Windows).
 - `tic` makes the deployment of docs easy and transparent.
-- `tic` uses R functions instead of Travis own functions.
+- `tic` uses R functions instead of YAML defintions.
 - `tic` uses `rcmdcheck::rcmdcheck()` instead of R CMD CHECK. This enhanced version comes with the major among smaller advantages with the feature of showing the full log of failed tests.
 
-In `.travis.yml` most calls just refer to specfic `tic` calls. These `tic` commands are then specified in `tic.R`. The organization of `tic.R` is similar to Travis (and CIs in general): It uses "stages", i.e. different levels of logical layers that are executed in a specific order (e.g. `before_install` runs before stage `install`).
+In GHA YAML files most calls refer to specfic `tic` calls.
+These `tic` commands are then linked to definitions in `tic.R`.
+The organization of `tic.R` is similar to any CI/CD solution: It uses "stages", i.e. different levels of logical layers that are executed in a specific order (e.g. `before_install` runs before stage `install`).
 
 `tic.R` is subdivided into groups by environment variables referring to specific build stages.
 
-## mlr3
+## Initiating CI/CD on a new mlr3 repo
 
-The `.travis.yml` file should stay static.
-Everything is redirected to [`tic.R`](https://github.com/mlr-org/mlr3/blob/2ab14389ca79916259e3a6b08c88aa7542fb9c40/tic.R).
+If you want to install GHA via `tic` in a new repo and build a `pkgdown` site, you need to ensure that the CI build is allowed to deploy to the repo.
+This can be ensured by calling `tic::use_ghactions_deploy()` and **is always required** to build the pkgdown site.
 
-The *pkgdown* site is deployed into the `gh-pages` branch.
-This is done via the *tic* macro `do_pkgdown()`. Option `orphan = TRUE` means that the whole branch is wiped, storing only the most recent deployment.
+`tic` is able to auto-update itself by using a worfklow that runs once during the night.
+To set up this workflow, call `tic::use_update_tic()`.
+This workflow only works if there is a "secret" available called `TIC_UPDATE` which has scopes to update GitHub actions worfklows.
+To populate this secret, one needs to create a "Personal access token" with "workflow" scopes and add it to the repo via `tic::gha_add_secret("<token>", "TIC_UPDATE")`.
 
-R CMD Check is run by macro `do_package_checks()` .
-The build should fail for errors and warnings, not for notes.
+To install the YAML workflow definitions, you can call `tic::use_ghactions_yml()` or copy over existing YAML files from other mlr-org repos.
+`tic::use_ghactions_yml()` will install a GHA workflow that runs R CMD Check on Windows, Linux and macOS and aims to build `pkgdown` site (which only works if `tic::use_ghactions_deploy()` has been called before).
 
-`tic.R`
+## Notifications of failed builds
+
+As of today, only the account which set up a workflow initially gets notifications about failed builds.
+One can define whether these should appear as "GitHub notifications" alongside your GH feed or as emails (or both).
+
+The setting can be found within the "Notfications" setting in your personal account.
+
+![image](https://user-images.githubusercontent.com/8430564/153849782-b01a4bae-a67c-4e89-ac84-a2ec695cad2f.png)
+
+
+## Putting it all together
 
 ```r
-do_package_checks(error_on = "warning")
+# add general R CMD Check workflow
+tic::use_ghactions_yml()
 
-if (ci_has_env("BUILD_PKGDOWN")) {
-  do_pkgdown(orphan = TRUE)
-}
+# allow to deploy pkgdown site
+tic::use_ghactions_deploy()
+
+# ! Create PAT token with "workflow" scopes beforehand 
+tic::gha_add_secret("<token>", "TIC_UPDATE")
+tic::use_update_tic()
 ```
-
-Some packages of the mlr3 package family need some additional system libraries or other modifications of `tic.R` and `.travis.yml`.
-These repos therefore do not share the `tic.R` file mentioned above from the _mlr-ci_ repo but have their own distinct file.
-
-For some packages containing compiled code you need to add argument `document = FALSE` to the `do_pkgdown()` macro.
-This has to do with an issue going back to package *pkgbuild* that has some issues with compiled code in packages.
-See `tic.R` in [mlr3survival](https://github.com/mlr-org/mlr3survival/blob/master/tic.R) for an example.
-The mentioned error looks as follows:
-
-    Error in getNativeSymbolInfo(symNames, dll, unlist = FALSE, withRegistrationInfo = TRUE) :
-      must pass a package name, â€œDLLInfoâ€ or â€œDllInfoReferenceâ€ object
-
-## mlr3book
-
-A run of the build is triggered on each run of a mlr3* repo.
-
-This happens via [https://github.com/plume-lib/trigger-travis](https://github.com/plume-lib/trigger-travis).
-
-The following needs to be put into `tic.R` :
-
-    get_stage("after_success") %>%
-      add_code_step(system('sh inst/trigger-mlr3book.sh'))
-
-Additionally, place the following script in `inst/trigger-mlr3book.sh` :
-
-    echo "TRAVIS_BRANCH=$TRAVIS_BRANCH TRAVIS_PULL_REQUEST=$TRAVIS_PULL_REQUEST"
-    if [[ ($TRAVIS_BRANCH == master) &&
-          ($TRAVIS_PULL_REQUEST == false) ]] ; then
-      curl -LO --retry 3 https://raw.github.com/mernst/plume-lib/master/bin/trigger-travis.sh
-      sh trigger-travis.sh mlr-org mlr3book $TRAVIS_ACCESS_TOKEN "trigger from $TRAVIS_REPO_SLUG $TRAVIS_COMMIT"
-    else
-      echo "Not triggering a mlr3book deployment"
-    fi
-
-The `TRAVIS_ACCESS_TOKEN` of the repo can be queried from the terminal if the `travis` library is installed locally with `travis token` from the repo root. If you have it, store as an env variable in the TravisCI repo setting.
-
-## Travis debug mode
-
-1. Get your API token from your profile page at: [https://travis-ci.org/profile](https://travis-ci.org/profile)
-2. Send a POST request to `/job/:job_id/debug` replacing the `TOKEN` and `JOB_ID` values below:
-
-    #! /usr/bin/env bash
-        curl -s -X POST \\
-       -H "Content-Type: application/json" \\
-       -H "Accept: application/json" \\
-       -H "Travis-API-Version: 3" \\
-       -H "Authorization: token <TOKEN>" \\
-       -d '{ "quiet": true }' \\
-       <https://api.travis-ci.org/job/><JOB_ID>/debug
-
-The Job ID is displayed in the build log after expanding "Build system information".
-
-1. Head back to the web UI and in the log of your job. There you should see the following lines to connect to the VM:
-
-        Setting up debug tools.
-        Preparing debug sessions.
-        Use the following SSH command to access the interactive debugging environment:
-        ssh [ukjiuCEkxBBnRAe32Y8xCH0zj@ny2.tmate.io](mailto:ukjiuCEkxBBnRAe32Y8xCH0zj@ny2.tmate.io)
-
-2. Connect from your computer using SSH into the interactive session, and once you're done, just type exit and your build will terminate.
-
-Once in the SSH session, these `bash` functions will come in handy to run the different phases in your build: [https://docs.travis-ci.com/user/running-build-in-debug-mode/#Things-to-do-once-you-are-inside-the-debug-VM](https://docs.travis-ci.com/user/running-build-in-debug-mode/#Things-to-do-once-you-are-inside-the-debug-VM)
+ 

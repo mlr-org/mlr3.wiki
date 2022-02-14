@@ -37,6 +37,11 @@ The setting can be found within the "Notfications" setting in your personal acco
 
 ![image](https://user-images.githubusercontent.com/8430564/153849782-b01a4bae-a67c-4e89-ac84-a2ec695cad2f.png)
 
+## pkgdown URL
+
+To create pkgdown urls in the form of `<pkgname>.mlr-org.com` we need to create a CNAME entry in the DNS zone of mlr-org.com
+This can be done by Patrick, Michel or Bernd and unfortunately we cannot add more people as the free plan from Netflify only allows three people.
+Hence, please write one of the three (preferred Patrick or Michel) and ask them to add a CNAME entry for a new mlr3package.
 
 ## Putting it all together
 

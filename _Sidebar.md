@@ -1,7 +1,3 @@
-#### General
-
-1. [Developer Team](https://github.com/mlr-org/mlr3/wiki/Developer-Team)
-1. [Extension Packages](https://github.com/mlr-org/mlr3/wiki/Extension-Packages)
 1. [FAQ](https://github.com/mlr-org/mlr3/wiki/FAQ)
 
 #### For Developers

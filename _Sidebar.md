@@ -1,4 +1,4 @@
-1. [FAQ](https://github.com/mlr-org/mlr3/wiki/FAQ)
+#### [FAQ](https://github.com/mlr-org/mlr3/wiki/FAQ)
 
 #### For Developers
 

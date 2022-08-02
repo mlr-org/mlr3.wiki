@@ -21,7 +21,6 @@ tab = rowwise_table(
     "mlr3fairness",     "tic",      
     "mlr3filters",      "tic",      
     "mlr3fselect",      "tic",      
-    "mlr3gallery",      "tic",      
     "mlr3hyperband",    "tic",      
     "mlr3keras",        "tic",      
     "mlr3learners",     "tic",      

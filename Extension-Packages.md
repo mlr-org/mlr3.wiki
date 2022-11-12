@@ -83,6 +83,10 @@ Visualization via [ggplot2](https://cran.r-project.org/package=ggplot2)'s `autop
 
 Connects the [`mlrMBO`](https://github.com/mlr-org/mlrMBO) package for Bayesian optimization with `mlr3` and makes it available for efficient tuning of machine learning algorithms.
 
+## [mlr3fairness](https://github.com/mlr-org/mlr3fairness)
+
+Extension for fair machine learning via mlr3.
+
 # In Development
 
 ## [mlr3batchmark](https://github.com/mlr-org/mlr3batchmark)
@@ -117,10 +121,6 @@ Mixed Integer Evolutionary Strategies optimization.
 ## [mlr3tuningspaces](https://github.com/mlr-org/mlr3tuningspaces)
 
 Default search spaces for tuning for many mlr3 learners.
-
-## [mlr3fairness](https://github.com/mlr-org/mlr3fairness)
-
-Extension for fairness in machine learning. Google Summer of Code project.
 
 ## [mlr3spatial](https://github.com/mlr-org/mlr3spatial)
 

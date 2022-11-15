@@ -71,7 +71,7 @@ I am working on mlr3fswrap and mlr3spatiotemporal.
 | ---  | ---  | --- |
 
 PhD Student at LMU Munich.
-Mostly contributed to mlr3pipelines. Started to finalize mlr3mbo.
+Author and Maintainer of mlr3mbo. Contributed to mlr3pipelines.
 
 ***
 

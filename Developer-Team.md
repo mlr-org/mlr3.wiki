@@ -67,7 +67,7 @@ I am working on mlr3fswrap and mlr3spatiotemporal.
 
 ***
 
-| Lennart Schneider | ![](https://i.imgur.com/W6a3t3l.png) | Contributor
+| Lennart Schneider | ![](https://i.imgur.com/W6a3t3l.png) | Core
 | ---  | ---  | --- |
 
 PhD Student at LMU Munich.

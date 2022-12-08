@@ -36,7 +36,7 @@ tab = rowwise_table(
     "mlr3tuning",       "r-cmd-check",
     "mlr3tuningspaces", "r-cmd-check",
     "mlr3verse",        "r-cmd-check",
-    "mlr3viz",          "tic",
+    "mlr3viz",          "r-cmd-check",
     "paradox",          "r-cmd-check"
 )
 

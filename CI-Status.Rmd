@@ -15,7 +15,7 @@ tab = rowwise_table(
     "mlr3batchmark",    "r-cmd-check",
     "mlr3benchmark",    "tic",
     "mlr3book",         "mlr3book",
-    "mlr3cluster",      "tic",
+    "mlr3cluster",      "r-cmd-check",
     "mlr3data",         "r-cmd-check",
     "mlr3db",           "r-cmd-check",
     "mlr3fairness",     "tic",

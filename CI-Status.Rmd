@@ -34,7 +34,7 @@ tab = rowwise_table(
     "mlr3oml",          "tic",
     "mlr3ordinal",      "r-cmd-check",
     "mlr3pipelines",    "tic",
-    "mlr3proba",        "tic",
+    "mlr3proba",        "r-cmd-check",
     "mlr3spatial",      "r-cmd-check",
     "mlr3spatiotempcv", "tic",
     "mlr3tuning",       "r-cmd-check",

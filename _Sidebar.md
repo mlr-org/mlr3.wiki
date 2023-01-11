@@ -21,4 +21,5 @@
 1. [PR Guidelines](https://github.com/mlr-org/mlr3/wiki/PR-Guidelines)
 1. [Integrating extension packages](https://github.com/mlr-org/mlr3/wiki/Integrating-Ecosystem)
 1. [Collecting quarterly package updates](https://github.com/mlr-org/mlr3/wiki/Collecting-quarterly-package-updates)
+1. [Updating the mlr overview image](https://github.com/mlr-org/mlr3/wiki/Updating-the-mlr-org-package-overview-image)
 

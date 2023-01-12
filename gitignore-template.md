@@ -1,5 +1,5 @@
 Default `gitignore` file created with [gitignore.io)(gitignore.io) and additional custom rules.
-If something is missing, please add to the `# Custom rules` section.
+If something is missing, please add it to the `# Custom rules` section.
 
 ```sh
 # File created using '.gitignore Generator' for Visual Studio Code: https://bit.ly/vscode-gig

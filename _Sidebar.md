@@ -22,4 +22,5 @@
 1. [Integrating extension packages](https://github.com/mlr-org/mlr3/wiki/Integrating-Ecosystem)
 1. [Cloning of all git repos](https://github.com/mlr-org/mlr3/wiki/Cloning-of-all-git-repos)
 1. [Collecting quarterly package updates](https://github.com/mlr-org/mlr3/wiki/Collecting-quarterly-package-updates)
+1. [gitignore Template](https://github.com/mlr-org/mlr3/wiki/gitignore-template)
 

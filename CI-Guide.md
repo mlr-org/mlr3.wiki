@@ -1,4 +1,8 @@
-We use the R package [tic](https://github.com/travis-ci/travis-build/pull/1265) to specify actions that should be executed on GitHub Actions.
+In the past, most `mlr3` packages relied on `tic` to specify the CI actions. 
+This has mostly been replaced by configuring the CI workflows in pure `yaml`. 
+Predefined workflows that can be adjusted to the need of the specific package, can be found in the [actions repository](https://nceas.github.io/oss-lessons/parallel-computing-in-r/parallel-computing-in-r.html) of the mlr-org.
+
+Below you can find some information about `tic`.
 
 ## tic
 

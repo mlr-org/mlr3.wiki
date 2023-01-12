@@ -185,34 +185,4 @@ revdep/
 
 # misc
 Meta/
-
-# Custom rules (everything added below won't be overriden by 'Generate .gitignore File' if you use 'Update' option)
-
-# R
-.Rprofile
-README.html
-src/*.o
-src/*.so
-src/*.dll
-
-# CRAN
-cran-comments.md
-CRAN-RELEASE
-CRAN-SUBMISSION
-
-# pkgdown
-docs/
-
-# renv
-renv/
-renv.lock
-
-# vscode
-.vscode
-
-# revdep
-revdep/
-
-# misc
-Meta/
 ```

@@ -1,4 +1,4 @@
-Default `gitignore` file created with [gitignore.io)(gitignore.io) and additional custom rules.
+Default `.gitignore` file created with [gitignore.io](https://gitignore.io) and additional custom rules.
 If something is missing, please add it to the `# Custom rules` section.
 
 ```sh

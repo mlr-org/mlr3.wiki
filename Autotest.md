@@ -1,0 +1,1 @@
+The `run_autotest()` function runs a Learner's automatic test suite. The function is documented in [mlr_test_helpers](https://mlr3.mlr-org.com/reference/mlr_test_helpers.html) and [helper_autotest.R](https://github.com/mlr-org/mlr3/blob/main/inst/testthat/helper_autotest.R).

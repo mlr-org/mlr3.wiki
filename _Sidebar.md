@@ -23,4 +23,5 @@
 1. [Updating the mlr overview image](https://github.com/mlr-org/mlr3/wiki/Updating-the-mlr-org-package-overview-image)
 1. [gitignore Template](https://github.com/mlr-org/mlr3/wiki/gitignore-template)
 1. [Autotest](https://github.com/mlr-org/mlr3/wiki/autotest)
+1. [Hashes](https://github.com/mlr-org/mlr3/wiki/hashes)
 

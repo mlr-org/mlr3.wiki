@@ -24,4 +24,5 @@
 1. [gitignore Template](https://github.com/mlr-org/mlr3/wiki/gitignore-template)
 1. [Autotest](https://github.com/mlr-org/mlr3/wiki/autotest)
 1. [Hashes](https://github.com/mlr-org/mlr3/wiki/hashes)
+1. [CRAN Parallelization](https://github.com/mlr-org/mlr3/wiki/CRAN-Parallelization)
 

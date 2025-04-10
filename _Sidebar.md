@@ -25,4 +25,5 @@
 1. [Autotest](https://github.com/mlr-org/mlr3/wiki/autotest)
 1. [Hashes](https://github.com/mlr-org/mlr3/wiki/hashes)
 1. [CRAN Parallelization](https://github.com/mlr-org/mlr3/wiki/CRAN-Parallelization)
+1. [Formatting NEWS files](https://github.com/mlr-org/mlr3/wiki/NEWS-formatting)
 

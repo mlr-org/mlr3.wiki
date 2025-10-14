@@ -16,7 +16,6 @@
 1. [Editor Setup](https://github.com/mlr-org/mlr3/wiki/Editor-Setup)
 1. [Style Guide](https://github.com/mlr-org/mlr3/wiki/Style-Guide)
 
-
 **Misc**
 1. [PR Guidelines](https://github.com/mlr-org/mlr3/wiki/PR-Guidelines)
 1. [Integrating extension packages](https://github.com/mlr-org/mlr3/wiki/Integrating-Ecosystem)
@@ -26,4 +25,5 @@
 1. [Hashes](https://github.com/mlr-org/mlr3/wiki/hashes)
 1. [CRAN Parallelization](https://github.com/mlr-org/mlr3/wiki/CRAN-Parallelization)
 1. [Formatting NEWS files](https://github.com/mlr-org/mlr3/wiki/NEWS-formatting)
+1. [C-Functions](https://github.com/mlr-org/mlr3/wiki/C-Functions)
 

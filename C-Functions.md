@@ -17,11 +17,11 @@ docker run -v `pwd`/package:/rchk/package kalibera/rchk:latest /rchk/package/bbo
 
 ```bash
 rm -f src/*.o src/*.so
-docker run -v `pwd`:/lto -it rhub/lto:latest /bin/bash
-R -q -e "pak::pkg_install('deps::bbotk', dependencies = TRUE)"
-cd lto
+docker run -v `pwd`:/package -it rhub/lto:latest /bin/bash
+cd package
 R CMD build .
-R CMD check bbotk_1.7.0.9000.tar.gz
+R -q -e "pak::pkg_install('deps::.', dependencies = TRUE)"
+R CMD check bbotk_1.7.0.9000.tar.gz --no-manual --no-build-vignettes
 ```
 
 ## GCC-ASAN
@@ -31,6 +31,6 @@ rm -f src/*.o src/*.so
 docker run -v `pwd`:/package -it rhub/gcc-asan:latest /bin/bash
 cd package
 R CMD build .
-R -q -e "pak::pkg_install('deps::bbotk_1.7.0.9000.tar.gz', dependencies = TRUE)"
+R -q -e "pak::pkg_install('deps::.', dependencies = TRUE)"
 R CMD check bbotk_1.7.0.9000.tar.gz ---no-manual --no-build-vignettes
 ```

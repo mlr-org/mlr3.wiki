@@ -9,7 +9,7 @@ rm -f src/*.o src/*.so
 docker pull kalibera/rchk:latest
 mkdir package
 R CMD build .
-mv bbotk_1.7.0.9000.tar.gz packages/
+mv bbotk_1.7.0.9000.tar.gz package/
 docker run -v `pwd`/package:/rchk/package kalibera/rchk:latest /rchk/package/bbotk_1.7.0.9000.tar.gz 
 ```
 

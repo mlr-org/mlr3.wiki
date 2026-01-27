@@ -26,4 +26,5 @@
 1. [CRAN Parallelization](https://github.com/mlr-org/mlr3/wiki/CRAN-Parallelization)
 1. [Formatting NEWS files](https://github.com/mlr-org/mlr3/wiki/NEWS-formatting)
 1. [C-Functions](https://github.com/mlr-org/mlr3/wiki/C-Functions)
+1. [Deprecated Learners](https://github.com/mlr-org/mlr3/wiki/Deprectated-Learners)
 

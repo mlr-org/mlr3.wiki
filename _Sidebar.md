@@ -5,8 +5,6 @@
 **CI**
 
 1. [CI Status](https://github.com/mlr-org/mlr3/wiki/CI-Status)
-1. [CI Setup Guide](https://github.com/mlr-org/mlr3/wiki/CI-Guide)
-1. [precommit](https://github.com/mlr-org/mlr3/wiki/precommit)
 
 **Roxygen** (Documentation)
 1. [Roxygen Guide](https://github.com/mlr-org/mlr3/wiki/Roxygen-Guide)
